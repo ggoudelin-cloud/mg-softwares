@@ -1,232 +1,323 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-title-fr="Politique de confidentialité — MG Softwares" data-desc-fr="Politique de confidentialité des applications MG Softwares (Gamiz, AutoZen, Budget Familial, VapeCraft) : données, Google Drive, cookies, droits." data-title-en="Privacy Policy — MG Softwares" data-desc-en="Privacy policy of MG Softwares apps (Gamiz, AutoZen, Budget Familial, VapeCraft): data, Google Drive, cookies, rights." data-title-it="Informativa sulla privacy — MG Softwares" data-desc-it="Informativa sulla privacy delle app MG Softwares (Gamiz, AutoZen, Budget Familial, VapeCraft): dati, Google Drive, cookie, diritti." data-title-de="Datenschutzerklärung — MG Softwares" data-desc-de="Datenschutzerklärung der MG-Softwares-Apps (Gamiz, AutoZen, Budget Familial, VapeCraft): Daten, Google Drive, Cookies, Rechte.">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-Frame-Options" content="DENY">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:;">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0a0a0f">
-  <!-- ─── SEO ─── -->
-  <meta name="description" content="Politique de confidentialité de MG Softwares — Comment nous collectons, utilisons et protégeons vos données personnelles dans nos applications Gamiz, AutoZen, Budget Familial et VapeCraft.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://mg-softwares.fr/privacy.html">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mg-softwares.fr/privacy.html">
-  <meta property="og:title" content="Politique de confidentialité — MG Softwares">
-  <meta property="og:site_name" content="MG Softwares">
-  <title>Politique de confidentialité — MG Softwares</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <style>
-    :root{--c-bg:#0a0a0f;--c-surface:#11111a;--c-card:#16161f;--c-border:rgba(255,255,255,0.07);--c-text:#f0f0f8;--c-muted:#8888aa;--c-lime:#c8f230;--c-violet:#9b5dff;--c-cyan:#00e5d4;--c-pink:#ff3d9a;--font-display:'Plus Jakarta Sans',sans-serif;--font-body:'DM Sans',sans-serif;}
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    body{background:var(--c-bg);color:var(--c-text);font-family:var(--font-body);font-size:16px;line-height:1.75;padding:0 0 80px;}
-    .blobs{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
-    .blob{position:absolute;border-radius:50%;filter:blur(120px);opacity:0.09;}
-    .blob-1{width:500px;height:500px;background:var(--c-violet);top:-150px;left:-100px;}
-    .blob-2{width:400px;height:400px;background:var(--c-cyan);bottom:-100px;right:-100px;}
-    .mgs-header{background:rgba(10,10,15,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--c-border);position:sticky;top:0;z-index:100;}
-    .mgs-header-inner{max-width:860px;margin:0 auto;padding:0 28px;height:64px;display:flex;align-items:center;justify-content:space-between;}
-    .mgs-logo{font-family:var(--font-display);font-size:1.1rem;font-weight:800;color:var(--c-text);text-decoration:none;}
-    .mgs-logo span{color:var(--c-violet);}
-    .mgs-back{font-size:0.85rem;color:var(--c-muted);text-decoration:none;display:inline-flex;align-items:center;gap:4px;transition:color .2s;}
-    .mgs-back:hover{color:var(--c-text);}
-    .container{max-width:860px;margin:0 auto;padding:0 28px;position:relative;z-index:1;}
-    .page-top{padding:56px 0 40px;border-bottom:1px solid var(--c-border);margin-bottom:48px;}
-    .badge{display:inline-block;font-size:0.75rem;font-weight:700;background:var(--c-card);border:1px solid var(--c-border);color:var(--c-muted);padding:4px 12px;border-radius:20px;margin-bottom:20px;letter-spacing:0.03em;}
-    h1{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;letter-spacing:-0.03em;margin-bottom:12px;}
-    .subtitle{color:var(--c-muted);font-size:0.95rem;}
-    section{margin-bottom:40px;}
-    h3{font-family:var(--font-display);font-size:0.72rem;font-weight:700;color:var(--c-lime);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--c-border);}
-    p{color:var(--c-muted);font-size:0.9rem;margin-bottom:12px;font-weight:300;}
-    p strong{color:var(--c-text);font-weight:600;}
-    p a{color:var(--c-violet);text-decoration:none;}
-    p a:hover{text-decoration:underline;}
-    p code{background:var(--c-card);border:1px solid var(--c-border);border-radius:4px;padding:1px 6px;font-size:0.82rem;color:var(--c-cyan);}
-    ul{list-style:none;padding:0;margin-bottom:12px;}
-    ul li{font-size:0.9rem;color:var(--c-muted);padding:7px 0 7px 20px;position:relative;border-bottom:1px solid rgba(255,255,255,0.04);font-weight:300;}
-    ul li::before{content:'→';position:absolute;left:0;color:var(--c-violet);font-size:0.75rem;top:9px;}
-    ul li strong{color:var(--c-text);font-weight:600;}
-    ul li a{color:var(--c-violet);text-decoration:none;}
-    ul li a:hover{text-decoration:underline;}
-    .app-tag{display:inline-block;background:rgba(155,93,255,0.12);color:var(--c-violet);font-size:0.75rem;font-weight:700;padding:3px 10px;border-radius:6px;margin-right:6px;margin-bottom:8px;}.app-tag.az{background:rgba(59,108,247,0.12);color:#6b8ffb;}.app-tag.bf{background:rgba(212,175,55,0.12);color:#d4af37;}.app-tag.vc{background:rgba(79,142,247,0.12);color:#4F8EF7;}.app-sub-h{font-size:0.82rem;font-weight:700;color:var(--c-text);margin:20px 0 8px;}
-    .info-box{background:var(--c-card);border:1px solid var(--c-border);border-left:3px solid var(--c-lime);border-radius:12px;padding:16px 20px;font-size:0.88rem;color:var(--c-muted);margin-bottom:16px;font-weight:300;}
-    footer{margin-top:64px;padding-top:28px;border-top:1px solid var(--c-border);text-align:center;font-size:0.82rem;color:var(--c-muted);}
-    footer a{color:var(--c-violet);text-decoration:none;}
-    footer a:hover{text-decoration:underline;}
-    @media(max-width:600px){.mgs-header-inner{padding:0 16px;}.container{padding:0 16px;}}
-  </style>
-  <script src="i18n.js"></script>
-  </head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Politique de confidentialité — MG Softwares</title>
+<meta name="description" content="Politique de confidentialité des applications MG Softwares (Gamiz, AutoZen, Budget Familial, VapeCraft) : données, Google Drive, cookies, droits.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FFF6E5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14152B" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://mg-softwares.fr/privacy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MG Softwares">
+<meta property="og:title" content="Politique de confidentialité — MG Softwares"><meta property="og:description" content="Politique de confidentialité des applications MG Softwares (Gamiz, AutoZen, Budget Familial, VapeCraft) : données, Google Drive, cookies, droits.">
+<meta property="og:url" content="https://mg-softwares.fr/privacy.html">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style>[data-l]{display:none}html[lang="fr"] [data-l="fr"],html[lang="en"] [data-l="en"],html[lang="it"] [data-l="it"],html[lang="de"] [data-l="de"]{display:revert}</style>
+<link rel="stylesheet" href="site.css">
+<script>(function(){try{var l=localStorage.getItem('mgs_lang');if(!l){l=(navigator.language||'fr').slice(0,2);}if(['fr','en','it','de'].indexOf(l)<0)l='fr';document.documentElement.lang=l;var t=localStorage.getItem('mgs_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
 <body>
-<div class="blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html" aria-label="MG Softwares"><i>MG</i><span>Softwares</span></a>
+<nav class="menu" id="menu" aria-label="Menu">
+<a href="gamiz.html">Gamiz</a>
+<a href="index.html#apps"><span data-l="fr">Apps</span><span data-l="en">Apps</span><span data-l="it">App</span><span data-l="de">Apps</span></a>
+<a href="index.html#about"><span data-l="fr">À propos</span><span data-l="en">About</span><span data-l="it">Chi sono</span><span data-l="de">Über mich</span></a>
+<a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="en">Contact</span><span data-l="it">Contatto</span><span data-l="de">Kontakt</span></a>
+</nav>
+<div class="tools">
+<select class="pill lang" id="lang" aria-label="Langue / Language">
+<option value="fr">FR</option><option value="en">EN</option><option value="it">IT</option><option value="de">DE</option></select>
+<button class="pill" id="theme" type="button" aria-label="Thème / Theme">🌓</button>
+<button class="pill burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></div></header>
+<main class="legal"><div class="wrap">
+<a href="index.html" class="small"><span data-l="fr">← Retour au site</span><span data-l="en">← Back to site</span><span data-l="it">← Torna al sito</span><span data-l="de">← Zurück zur Website</span></a>
+<h1><span data-l="fr">Politique de confidentialité</span><span data-l="en">Privacy Policy</span><span data-l="it">Informativa sulla privacy</span><span data-l="de">Datenschutzerklärung</span></h1>
+<p class="small"><b><span data-l="fr">Dernière mise à jour : 13 décembre 2026</span><span data-l="en">Last updated: 13 December 2026</span><span data-l="it">Ultimo aggiornamento: 13 dicembre 2026</span><span data-l="de">Letzte Aktualisierung: 13. Dezember 2026</span></b></p>
+<p class="lead"><span data-l="fr">Applicable à toutes les applications MG Softwares et au site mg-softwares.fr</span><span data-l="en">Applies to all MG Softwares apps and the mg-softwares.fr website</span><span data-l="it">Valida per tutte le app MG Softwares e per il sito mg-softwares.fr</span><span data-l="de">Gilt für alle MG-Softwares-Apps und die Website mg-softwares.fr</span></p>
+<div data-l="fr">
+<div class="note ok"><strong>L'essentiel.</strong> MG Softwares n'a aucun serveur qui stocke les données de vos applications. Elles restent sur votre appareil et, si vous le décidez, dans votre propre Google Drive. Je ne vends rien, je n'affiche aucune publicité et je ne reçois pas le contenu de vos parties, budgets ou carnets d'entretien.</div>
 
-<header class="mgs-header">
-  <div class="mgs-header-inner">
-    <a href="index.html" class="mgs-logo"><div style="width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#9b5dff,#c8f230);box-shadow:0 0 8px rgba(155,93,255,.6);flex-shrink:0;margin-right:-2px"></div>MG<span> Softwares</span></a>
-    <a href="index.html" class="mgs-back" data-i18n="priv.back">← Retour au site</a>
-  </div>
-</header>
+<section id="resp"><h3>1. Qui est responsable ?</h3>
+<p><strong>MG Softwares</strong> est un projet personnel de développement d'applications, basé en France, édité par <strong>Gilles Goudelin</strong>, particulier.</p>
+<ul><li>Contact : <a data-mail href="#">contact [at] mg-softwares.fr</a></li><li>Site : <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li></ul></section>
 
-<div class="container">
-  <div class="page-top">
-    <div class="badge" data-i18n="priv.updated">Dernière mise à jour : 9 juin 2026</div>
-    <h1 data-i18n="priv.title">Politique de confidentialité</h1>
-    <p class="subtitle" data-i18n="priv.subtitle">Applicable à l'ensemble des applications MG Softwares</p>
-  </div>
+<section id="apps"><h3>2. Applications concernées</h3>
+<p>Cette politique s'applique à <strong>Gamiz</strong> (publiée sur Google Play), ainsi qu'à <strong>AutoZen</strong>, <strong>Budget Familial</strong> et <strong>VapeCraft</strong> (en préparation, non encore publiées), et à toute future application publiée sous le nom MG Softwares. Pour les applications non publiées, cette page décrit le fonctionnement prévu.</p></section>
 
-  <section>
-    <h3 data-i18n="priv.s1.h">1. Qui sommes-nous ?</h3>
-    <p data-i18n="priv.s1.p"><strong>MG Softwares</strong> est un projet personnel de développement d'applications, basé en France, édité par <strong>Gilles Goudelin</strong>.</p>
-    <ul>
-      <li><span data-i18n="priv.s1.li1">Contact :</span> <a href="mailto:&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#109;&#103;&#45;&#115;&#111;&#102;&#116;&#119;&#97;&#114;&#101;&#115;&#46;&#102;&#114;">contact@mg-softwares.fr</a></li>
-      <li><span data-i18n="priv.s1.li2">Site :</span> <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li>
-    </ul>
-  </section>
+<section id="data"><h3>3. Données traitées et lieu de stockage</h3>
+<p>Chaque application enregistre ses données <strong>localement</strong>, dans le stockage du navigateur ou de l'application sur votre appareil. Je n'y ai pas accès.</p>
+<ul>
+<li><strong>Gamiz</strong> : noms et avatars des joueurs que vous saisissez, historique des parties et scores, préférences (thème, langue, sons).</li>
+<li><strong>AutoZen</strong> : véhicules, réparations, contrats d'entretien, rappels de révision, catégories et préférences.</li>
+<li><strong>Budget Familial</strong> : catégories, transactions, objectifs d'épargne, budgets et préférences.</li>
+<li><strong>VapeCraft</strong> : recettes, suivi de maturation (steep) et préférences.</li>
+</ul>
+<p>Aucune de ces données n'est envoyée à MG Softwares. Je n'ai ni compte utilisateur, ni base de données, ni serveur applicatif.</p></section>
 
-  <section>
-    <h3 data-i18n="priv.s2.h">2. Applications concernées</h3>
-    <p data-i18n="priv.s2.p">Cette politique s'applique à toutes les applications développées et publiées par MG Softwares :</p>
-    <div><span class="app-tag">Gamiz</span><span class="app-tag">Budget Familial</span><span class="app-tag">AutoZen</span><span class="app-tag">VapeCraft</span></div>
-    <p data-i18n="priv.s2.future">Ainsi qu'à toute future application publiée sous la marque MG Softwares.</p>
-  </section>
+<section id="drive"><h3>4. Google Drive (fonction facultative)</h3>
+<p>Si vous activez la sauvegarde ou la synchronisation, l'application vous demande l'autorisation de Google (OAuth). Vous pouvez ne jamais l'activer : l'application fonctionne sans.</p>
+<div class="tablewrap"><table>
+<tr><th>Autorisation demandée</th><th>À quoi elle sert</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Créer et modifier <strong>uniquement les fichiers créés par l'application</strong> dans votre Drive. L'application ne peut ni lire, ni modifier, ni supprimer vos autres fichiers.</td></tr>
+<tr><td><code>email</code></td><td>Afficher dans l'application l'adresse du compte Google connecté. Elle est conservée sur votre appareil et n'est pas envoyée à MG Softwares.</td></tr>
+</table></div>
+<ul>
+<li><strong>Fichier créé</strong> : <code>gamiz-backup.json</code> (Gamiz), <code>autozen-data.json</code> (AutoZen), <code>budget-data.json</code> (Budget Familial), <code>vape-backup.json</code> (VapeCraft).</li>
+<li><strong>Finalité</strong> : sauvegarder vos données, les retrouver sur un autre appareil et, dans Gamiz, partager une partie avec vos proches. Rien d'autre.</li>
+<li><strong>Jetons d'accès</strong> : ils sont stockés sur votre appareil et échangés directement entre votre appareil et Google. Ils ne passent pas par un serveur de MG Softwares.</li>
+<li><strong>Partage d'une partie (Gamiz)</strong> : le lien d'invitation contient l'identifiant du fichier et un jeton d'accès temporaire limité à l'autorisation <code>drive.file</code> de l'application. Ne l'envoyez qu'à des personnes de confiance.</li>
+<li><strong>Arrêter ou supprimer</strong> : déconnectez Drive dans les paramètres de l'application, ou retirez l'accès sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Supprimez ensuite le fichier dans votre Drive si vous le souhaitez.</li>
+</ul></section>
 
-  <section>
-    <h3 data-i18n="priv.s3.h">3. Données collectées et traitées</h3>
+<section id="google"><h3>5. Conformité à la politique de Google</h3>
+<p>L'utilisation et le transfert vers toute autre application des informations reçues des API Google respecteront la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Politique relative aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée (<em>Limited Use</em>).</p>
+<ul>
+<li>Les données Google ne sont utilisées que pour fournir les fonctions visibles dans l'application (sauvegarde, synchronisation, partage).</li>
+<li>Elles ne sont ni vendues, ni transférées à des tiers, ni utilisées pour la publicité ou le profilage.</li>
+<li>Personne chez MG Softwares ne lit ces données : elles ne me parviennent pas.</li>
+</ul></section>
 
-    <p style="margin-bottom:8px"><span class="app-tag">Gamiz</span></p>
-    <p class="app-sub-h">Stockage local sur votre appareil :</p>
-    <ul>
-      <li data-i18n="priv.s3.li1">Noms et avatars des joueurs (saisis par l'utilisateur)</li>
-      <li data-i18n="priv.s3.li2">Historique des parties et scores</li>
-      <li data-i18n="priv.s3.li3">Préférences de l'application (thème, langue, sons)</li>
-    </ul>
-    <p class="app-sub-h">Si vous activez Google Drive (optionnel) :</p>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-bottom:8px">Gamiz crée un fichier <code>gamiz-backup.json</code> dans votre Drive personnel. L'accès est strictement limité à ce seul fichier (<strong>scope drive.file</strong>). Gamiz ne peut pas lire, modifier ou supprimer vos autres fichiers Google Drive.</p>
-    <ul>
-      <li data-i18n="priv.s3.li4">Adresse email Google (pour identifier le compte et synchroniser)</li>
-      <li data-i18n="priv.s3.li5">Token OAuth (stocké de manière sécurisée, renouvelé automatiquement)</li>
-      <li>Identifiant du fichier <code>gamiz-backup.json</code> sur Google Drive</li>
-    </ul>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-top:4px">Révoquer l'accès : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> ou Paramètres → Déconnecter Drive dans l'application.</p>
+<section id="secu"><h3>6. Sécurité</h3>
+<p>Les échanges avec Google passent par HTTPS. Comme les données et les jetons restent sur votre appareil, leur protection dépend aussi de lui : verrouillez-le et gardez-le à jour. Aucun système n'étant infaillible, je ne peux pas promettre une sécurité absolue.</p></section>
 
-    <p style="margin:24px 0 8px"><span class="app-tag az">AutoZen</span></p>
-    <p class="app-sub-h">Stockage local sur votre appareil :</p>
-    <ul>
-      <li data-i18n="priv.s3.az.li1">Informations sur vos véhicules (nom, marque, modèle)</li>
-      <li data-i18n="priv.s3.az.li2">Historique des réparations (date, coût, garage, kilométrage, catégorie)</li>
-      <li data-i18n="priv.s3.az.li3">Contrats d'entretien (prestataire, durée, mensualité)</li>
-      <li data-i18n="priv.s3.az.li4">Rappels de révision (date, fréquence de renouvellement)</li>
-      <li data-i18n="priv.s3.az.li5">Catégories personnalisées et préférences de l'application</li>
-    </ul>
-    <p class="app-sub-h">Si vous activez Google Drive (optionnel) :</p>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-bottom:8px">AutoZen crée un fichier <code>autozen-data.json</code> dans votre Drive personnel. L'accès est strictement limité à ce seul fichier (<strong>scope drive.file</strong>). AutoZen ne peut pas lire, modifier ou supprimer vos autres fichiers Google Drive.</p>
-    <ul>
-      <li data-i18n="priv.s3.az.li6">Adresse email Google (pour identifier le compte et synchroniser)</li>
-      <li data-i18n="priv.s3.az.li7">Token OAuth (stocké localement, renouvelé silencieusement à expiration)</li>
-      <li>Identifiant du fichier <code>autozen-data.json</code> sur Google Drive</li>
-    </ul>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-top:4px">Révoquer l'accès : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> ou Paramètres → Déconnecter Drive dans l'application.</p>
-    <p class="app-sub-h">Notifications push (optionnel) :</p>
-    <p style="font-size:0.85rem;color:var(--c-muted)">AutoZen utilise les notifications push (via Service Worker) pour les rappels de révision, si vous y avez consenti dans votre navigateur. Aucune donnée n'est transmise à des serveurs tiers. Révocable à tout moment dans les paramètres du navigateur.</p>
+<section id="keep"><h3>7. Conservation</h3>
+<ul>
+<li>Données locales : conservées jusqu'à leur suppression dans l'application ou la désinstallation.</li>
+<li>Fichiers Google Drive : conservés dans votre Drive jusqu'à ce que vous les supprimiez.</li>
+<li>E-mails que vous m'envoyez : conservés le temps de vous répondre et de traiter votre demande.</li>
+</ul></section>
 
-    <p style="margin:32px 0 8px"><span class="app-tag bf">Budget Familial</span></p>
-    <p class="app-sub-h">Stockage local sur votre appareil :</p>
-    <ul>
-      <li>Catégories de dépenses et de revenus (créées par l'utilisateur)</li>
-      <li>Transactions financières (montant, date, catégorie, description)</li>
-      <li>Objectifs d'épargne et budgets mensuels</li>
-      <li>Préférences de l'application (devise, thème, langue)</li>
-    </ul>
-    <p class="app-sub-h">Si vous activez Google Drive (optionnel) :</p>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-bottom:8px">Budget Familial crée un fichier <code>budget-data.json</code> dans votre Drive personnel. L'accès est strictement limité à ce seul fichier (<strong>scope drive.file</strong>). Budget Familial ne peut pas lire, modifier ou supprimer vos autres fichiers Google Drive.</p>
-    <ul>
-      <li>Adresse email Google (pour identifier le compte et synchroniser)</li>
-      <li>Token OAuth (stocké localement de manière sécurisée, renouvelé automatiquement)</li>
-      <li>Identifiant du fichier <code>budget-data.json</code> sur Google Drive</li>
-    </ul>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-top:4px">Révoquer l'accès : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> ou Paramètres → Déconnecter Drive dans l'application.</p>
+<section id="rights"><h3>8. Vos droits</h3>
+<p>Vos données d'application étant chez vous, vous les consultez, corrigez, exportez ou supprimez directement dans l'application ou dans votre Drive. Pour les données que je détiens (vos e-mails), vous disposez des droits d'accès, de rectification, d'effacement, de portabilité et d'opposition prévus par le RGPD : écrivez à <a data-mail href="#">contact [at] mg-softwares.fr</a>. Vous pouvez aussi saisir la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>.</p></section>
 
-    <p style="margin:32px 0 8px"><span class="app-tag vc">VapeCraft</span></p>
-    <p class="app-sub-h">Stockage local sur votre appareil :</p>
-    <ul>
-      <li>Recettes e-liquid (ratio PG/VG, taux de nicotine, arômes, volumes)</li>
-      <li>Historique de steep (dates, durées, notes)</li>
-      <li>Préférences de l'application (thème, unités)</li>
-    </ul>
-    <p class="app-sub-h">Si vous activez Google Drive (optionnel) :</p>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-bottom:8px">VapeCraft crée un fichier <code>vape-backup.json</code> dans votre Drive personnel. L'accès est strictement limité à ce seul fichier (<strong>scope drive.file</strong>). VapeCraft ne peut pas lire, modifier ou supprimer vos autres fichiers Google Drive.</p>
-    <ul>
-      <li>Adresse email Google (pour identifier le compte et synchroniser)</li>
-      <li>Token OAuth (stocké de manière sécurisée, renouvelé automatiquement)</li>
-      <li>Identifiant du fichier <code>vape-backup.json</code> sur Google Drive</li>
-    </ul>
-    <p style="font-size:0.85rem;color:var(--c-muted);margin-top:4px">Révoquer l'accès : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> ou Paramètres → Déconnecter Drive dans l'application.</p>
+<section id="cookies"><h3>9. Cookies et traceurs</h3>
+<ul>
+<li><strong>Site mg-softwares.fr</strong> : Google Analytics (Google LLC) mesure l'audience (pages vues, pays) <strong>uniquement si vous l'acceptez</strong>. Votre choix est enregistré dans votre navigateur (clé <code>mgs_cookie_consent</code>) et modifiable à tout moment : <button class="lnk-btn" data-cookies type="button">Gérer mes cookies</button>.</li>
+<li><strong>Applications</strong> : aucun cookie publicitaire, aucun traceur. Le stockage du navigateur (localStorage, IndexedDB) sert uniquement à faire fonctionner l'application. AutoZen peut, si vous l'acceptez, afficher des notifications de rappel locales.</li>
+</ul></section>
 
-    <div class="info-box" style="margin-top:24px">🔒 Toutes les données sont chiffrées en transit (HTTPS) et ne sont jamais vendues, partagées ou utilisées à des fins publicitaires.</div>
-  </section>
+<section id="chg"><h3>10. Modifications</h3>
+<p>Cette politique peut évoluer, par exemple à la publication d'une nouvelle application. La date de mise à jour figure en haut de la page.</p></section>
 
-  <section>
-    <h3 data-i18n="priv.s5.h">5. Hébergement et sécurité</h3>
-    <ul>
-      <li data-i18n="priv.s5.li1">Les données sont hébergées en Europe (France / Union Européenne)</li>
-      <li data-i18n="priv.s5.li2">Communications chiffrées via HTTPS/TLS</li>
-      <li data-i18n="priv.s5.li3">Accès aux données limité au strict nécessaire</li>
-      <li data-i18n="priv.s5.li4">Aucune donnée transmise à des tiers à des fins commerciales</li>
-    </ul>
-  </section>
+<section id="contact"><h3>11. Contact</h3>
+<p>Pour toute question : <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
+</div><div data-l="en">
+<div class="note ok"><strong>In short.</strong> MG Softwares has no server that stores your app data. It stays on your device and, if you choose, in your own Google Drive. I sell nothing, show no ads, and I do not receive the content of your games, budgets or maintenance logs.</div>
 
-  <section>
-    <h3 data-i18n="priv.s6.h">6. Durée de conservation</h3>
-    <p data-i18n="priv.s6.p">Les données sont conservées tant que votre compte est actif. En cas de suppression de compte ou de désinstallation de l'application, vos données sont supprimées dans un délai de 30 jours.</p>
-  </section>
+<section id="resp"><h3>1. Who is responsible?</h3>
+<p><strong>MG Softwares</strong> is a personal app development project based in France, operated by <strong>Gilles Goudelin</strong>, an individual.</p>
+<ul><li>Contact: <a data-mail href="#">contact [at] mg-softwares.fr</a></li><li>Website: <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li></ul></section>
 
-  <section>
-    <h3 data-i18n="priv.s7.h">7. Vos droits (RGPD)</h3>
-    <p data-i18n="priv.s7.intro">Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants :</p>
-    <ul>
-      <li data-i18n="priv.s7.li1">Droit d'accès à vos données personnelles</li>
-      <li data-i18n="priv.s7.li2">Droit de rectification</li>
-      <li data-i18n="priv.s7.li3">Droit à l'effacement (droit à l'oubli)</li>
-      <li data-i18n="priv.s7.li4">Droit à la portabilité des données</li>
-      <li data-i18n="priv.s7.li5">Droit d'opposition au traitement</li>
-    </ul>
-    <p><span data-i18n="priv.s7.contact">Pour exercer ces droits, contactez-nous à :</span> <a href="mailto:&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#109;&#103;&#45;&#115;&#111;&#102;&#116;&#119;&#97;&#114;&#101;&#115;&#46;&#102;&#114;">contact@mg-softwares.fr</a></p>
-  </section>
+<section id="apps"><h3>2. Covered apps</h3>
+<p>This policy applies to <strong>Gamiz</strong> (published on Google Play), as well as <strong>AutoZen</strong>, <strong>Budget Familial</strong> and <strong>VapeCraft</strong> (in preparation, not yet published), and any future app published under the MG Softwares name. For unpublished apps, this page describes the planned behavior.</p></section>
 
-  <section>
-    <h3 data-i18n="priv.s8.h">8. Cookies et traceurs</h3>
-    <p data-i18n="priv.s8.web"><strong>Site web mg-softwares.fr :</strong> Ce site utilise <strong>Google Analytics</strong> (Google LLC) à des fins de <strong>mesure d'audience statistique</strong> uniquement (pages visitées, durée des sessions, pays d'origine). Ce service est <strong>activé uniquement après votre consentement explicite</strong>. Google Analytics 4 ne stocke pas les adresses IP. Aucune donnée n'est utilisée à des fins publicitaires ni transmise à des tiers. Vous pouvez retirer votre consentement en effaçant les données locales (clé : <code>mgs_cookie_consent</code>).</p>
-    <p data-i18n="priv.s8.app"><strong>Applications mobiles / PWA :</strong> Elles n'utilisent aucun cookie publicitaire ni outil de traçage. Le stockage local (localStorage) est utilisé uniquement pour sauvegarder vos préférences et données de jeu en local sur votre appareil.</p>
-  </section>
+<section id="data"><h3>3. Data processed and where it is stored</h3>
+<p>Each app saves its data <strong>locally</strong>, in the browser or app storage on your device. I have no access to it.</p>
+<ul>
+<li><strong>Gamiz</strong>: player names and avatars you enter, game history and scores, preferences (theme, language, sounds).</li>
+<li><strong>AutoZen</strong>: vehicles, repairs, maintenance contracts, service reminders, categories and preferences.</li>
+<li><strong>Budget Familial</strong>: categories, transactions, savings goals, budgets and preferences.</li>
+<li><strong>VapeCraft</strong>: recipes, steeping tracker and preferences.</li>
+</ul>
+<p>None of this data is sent to MG Softwares. I have no user accounts, no database and no application server.</p></section>
 
-  <section>
-    <h3 data-i18n="priv.s9.h">9. Modifications de cette politique</h3>
-    <p data-i18n="priv.s9.p">Nous nous réservons le droit de modifier cette politique à tout moment. En cas de modification substantielle, vous serez informé via l'application ou par email.</p>
-  </section>
+<section id="drive"><h3>4. Google Drive (optional feature)</h3>
+<p>If you enable backup or sync, the app asks for Google's authorization (OAuth). You can leave it off: the app works without it.</p>
+<div class="tablewrap"><table>
+<tr><th>Permission requested</th><th>What it is for</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Create and edit <strong>only the files created by the app</strong> in your Drive. The app cannot read, edit or delete your other files.</td></tr>
+<tr><td><code>email</code></td><td>Show the connected Google account's address in the app. It stays on your device and is not sent to MG Softwares.</td></tr>
+</table></div>
+<ul>
+<li><strong>File created</strong>: <code>gamiz-backup.json</code> (Gamiz), <code>autozen-data.json</code> (AutoZen), <code>budget-data.json</code> (Budget Familial), <code>vape-backup.json</code> (VapeCraft).</li>
+<li><strong>Purpose</strong>: back up your data, retrieve it on another device and, in Gamiz, share a game with people you know. Nothing else.</li>
+<li><strong>Access tokens</strong>: stored on your device and exchanged directly between your device and Google. They never go through an MG Softwares server.</li>
+<li><strong>Sharing a game (Gamiz)</strong>: the invitation link contains the file identifier and a temporary access token limited to the app's <code>drive.file</code> permission. Only send it to people you trust.</li>
+<li><strong>Stop or delete</strong>: disconnect Drive in the app settings, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Then delete the file from your Drive if you wish.</li>
+</ul></section>
 
-  <section>
-    <h3 data-i18n="priv.s10.h">10. Contact</h3>
-    <p data-i18n="priv.s10.p">Pour toute question relative à cette politique ou à vos données personnelles :</p>
-    <ul>
-      <li>Email : <a href="mailto:&#99;&#111;&#110;&#116;&#97;&#99;&#116;&#64;&#109;&#103;&#45;&#115;&#111;&#102;&#116;&#119;&#97;&#114;&#101;&#115;&#46;&#102;&#114;">contact@mg-softwares.fr</a></li>
-      <li>Site : <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li>
-    </ul>
-  </section>
+<section id="google"><h3>5. Compliance with Google's policy</h3>
+<p>The use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<ul>
+<li>Google data is used only to provide the features visible in the app (backup, sync, sharing).</li>
+<li>It is not sold, transferred to third parties, or used for advertising or profiling.</li>
+<li>Nobody at MG Softwares reads this data: it never reaches me.</li>
+</ul></section>
 
-  <footer>
-    <span data-i18n="footer.copy">© 2026 MG Softwares — France 🇫🇷</span> &nbsp;|&nbsp;
-    <a href="index.html" data-i18n="footer.backsite">Retour au site</a> &nbsp;|&nbsp;
-    <a href="terms.html" data-i18n="footer.terms">CGU</a> &nbsp;|&nbsp;
-    <a href="mentions-legales.html" data-i18n="footer.mentions">Mentions légales</a>
-  </footer>
+<section id="secu"><h3>6. Security</h3>
+<p>Exchanges with Google use HTTPS. Because data and tokens stay on your device, their protection also depends on it: lock it and keep it up to date. No system is infallible, so I cannot promise absolute security.</p></section>
+
+<section id="keep"><h3>7. Retention</h3>
+<ul>
+<li>Local data: kept until you delete it in the app or uninstall.</li>
+<li>Google Drive files: kept in your Drive until you delete them.</li>
+<li>E-mails you send me: kept as long as needed to reply and handle your request.</li>
+</ul></section>
+
+<section id="rights"><h3>8. Your rights</h3>
+<p>Since your app data is with you, you can view, correct, export or delete it directly in the app or in your Drive. For the data I do hold (your e-mails), you have the GDPR rights of access, rectification, erasure, portability and objection: write to <a data-mail href="#">contact [at] mg-softwares.fr</a>. You may also contact your data protection authority (in France, the <a href="https://www.cnil.fr" rel="noopener">CNIL</a>).</p></section>
+
+<section id="cookies"><h3>9. Cookies and trackers</h3>
+<ul>
+<li><strong>Website mg-softwares.fr</strong>: Google Analytics (Google LLC) measures audience (page views, country) <strong>only if you accept</strong>. Your choice is saved in your browser (key <code>mgs_cookie_consent</code>) and can be changed at any time: <button class="lnk-btn" data-cookies type="button">Manage my cookies</button>.</li>
+<li><strong>Apps</strong>: no advertising cookies, no trackers. Browser storage (localStorage, IndexedDB) is used only to make the app work. AutoZen may show local reminder notifications if you allow them.</li>
+</ul></section>
+
+<section id="chg"><h3>10. Changes</h3>
+<p>This policy may change, for example when a new app is published. The update date is shown at the top of the page.</p></section>
+
+<section id="contact"><h3>11. Contact</h3>
+<p>For any question: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
+</div><div data-l="it">
+<div class="note ok"><strong>In sintesi.</strong> MG Softwares non ha alcun server che conservi i dati delle vostre app. Restano sul vostro dispositivo e, se lo decidete, nel vostro Google Drive. Non vendo nulla, non mostro pubblicità e non ricevo il contenuto delle vostre partite, dei budget o dei libretti di manutenzione.</div>
+
+<section id="resp"><h3>1. Chi è il responsabile?</h3>
+<p><strong>MG Softwares</strong> è un progetto personale di sviluppo di app con sede in Francia, gestito da <strong>Gilles Goudelin</strong>, privato.</p>
+<ul><li>Contatto: <a data-mail href="#">contact [at] mg-softwares.fr</a></li><li>Sito: <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li></ul></section>
+
+<section id="apps"><h3>2. App interessate</h3>
+<p>Questa informativa si applica a <strong>Gamiz</strong> (pubblicata su Google Play), nonché ad <strong>AutoZen</strong>, <strong>Budget Familial</strong> e <strong>VapeCraft</strong> (in preparazione, non ancora pubblicate) e a ogni futura app pubblicata con il nome MG Softwares. Per le app non ancora pubblicate, questa pagina descrive il funzionamento previsto.</p></section>
+
+<section id="data"><h3>3. Dati trattati e dove sono conservati</h3>
+<p>Ogni app salva i propri dati <strong>in locale</strong>, nella memoria del browser o dell'app sul vostro dispositivo. Non vi ho accesso.</p>
+<ul>
+<li><strong>Gamiz</strong>: nomi e avatar dei giocatori che inserite, cronologia delle partite e punteggi, preferenze (tema, lingua, suoni).</li>
+<li><strong>AutoZen</strong>: veicoli, riparazioni, contratti di manutenzione, promemoria di revisione, categorie e preferenze.</li>
+<li><strong>Budget Familial</strong>: categorie, transazioni, obiettivi di risparmio, budget e preferenze.</li>
+<li><strong>VapeCraft</strong>: ricette, monitoraggio della maturazione (steep) e preferenze.</li>
+</ul>
+<p>Nessuno di questi dati viene inviato a MG Softwares. Non ho account utente, database né server applicativo.</p></section>
+
+<section id="drive"><h3>4. Google Drive (funzione facoltativa)</h3>
+<p>Se attivate il backup o la sincronizzazione, l'app chiede l'autorizzazione di Google (OAuth). Potete non attivarla mai: l'app funziona senza.</p>
+<div class="tablewrap"><table>
+<tr><th>Autorizzazione richiesta</th><th>A cosa serve</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Creare e modificare <strong>solo i file creati dall'app</strong> nel vostro Drive. L'app non può leggere, modificare o eliminare gli altri vostri file.</td></tr>
+<tr><td><code>email</code></td><td>Mostrare nell'app l'indirizzo dell'account Google collegato. Resta sul vostro dispositivo e non viene inviato a MG Softwares.</td></tr>
+</table></div>
+<ul>
+<li><strong>File creato</strong>: <code>gamiz-backup.json</code> (Gamiz), <code>autozen-data.json</code> (AutoZen), <code>budget-data.json</code> (Budget Familial), <code>vape-backup.json</code> (VapeCraft).</li>
+<li><strong>Finalità</strong>: salvare i dati, ritrovarli su un altro dispositivo e, in Gamiz, condividere una partita con i vostri cari. Nient'altro.</li>
+<li><strong>Token di accesso</strong>: conservati sul vostro dispositivo e scambiati direttamente tra il dispositivo e Google. Non passano da alcun server di MG Softwares.</li>
+<li><strong>Condivisione di una partita (Gamiz)</strong>: il link di invito contiene l'identificativo del file e un token di accesso temporaneo limitato all'autorizzazione <code>drive.file</code> dell'app. Inviatelo solo a persone di fiducia.</li>
+<li><strong>Interrompere o eliminare</strong>: scollegate Drive nelle impostazioni dell'app o revocate l'accesso su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Poi eliminate il file dal vostro Drive, se volete.</li>
+</ul></section>
+
+<section id="google"><h3>5. Conformità alla politica di Google</h3>
+<p>L'uso e il trasferimento a qualsiasi altra app delle informazioni ricevute dalle API di Google rispetteranno la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, inclusi i requisiti di uso limitato (<em>Limited Use</em>).</p>
+<ul>
+<li>I dati Google sono usati solo per fornire le funzioni visibili nell'app (backup, sincronizzazione, condivisione).</li>
+<li>Non sono venduti, né trasferiti a terzi, né usati per pubblicità o profilazione.</li>
+<li>Nessuno di MG Softwares legge questi dati: non mi arrivano.</li>
+</ul></section>
+
+<section id="secu"><h3>6. Sicurezza</h3>
+<p>Gli scambi con Google avvengono tramite HTTPS. Poiché dati e token restano sul vostro dispositivo, la loro protezione dipende anche da esso: bloccatelo e tenetelo aggiornato. Nessun sistema è infallibile, quindi non posso promettere una sicurezza assoluta.</p></section>
+
+<section id="keep"><h3>7. Conservazione</h3>
+<ul>
+<li>Dati locali: conservati finché non li eliminate nell'app o disinstallate.</li>
+<li>File di Google Drive: restano nel vostro Drive finché non li eliminate.</li>
+<li>E-mail che mi inviate: conservate il tempo necessario per rispondere e gestire la richiesta.</li>
+</ul></section>
+
+<section id="rights"><h3>8. I vostri diritti</h3>
+<p>Poiché i dati delle app sono presso di voi, potete consultarli, correggerli, esportarli o eliminarli direttamente nell'app o nel vostro Drive. Per i dati che detengo (le vostre e-mail) avete i diritti GDPR di accesso, rettifica, cancellazione, portabilità e opposizione: scrivete a <a data-mail href="#">contact [at] mg-softwares.fr</a>. Potete anche rivolgervi all'autorità per la protezione dei dati (in Francia la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>).</p></section>
+
+<section id="cookies"><h3>9. Cookie e tracciatori</h3>
+<ul>
+<li><strong>Sito mg-softwares.fr</strong>: Google Analytics (Google LLC) misura il pubblico (pagine viste, paese) <strong>solo se accettate</strong>. La scelta è salvata nel browser (chiave <code>mgs_cookie_consent</code>) e modificabile in ogni momento: <button class="lnk-btn" data-cookies type="button">Gestisci i cookie</button>.</li>
+<li><strong>App</strong>: nessun cookie pubblicitario, nessun tracciatore. La memoria del browser (localStorage, IndexedDB) serve solo a far funzionare l'app. AutoZen può mostrare promemoria locali se li autorizzate.</li>
+</ul></section>
+
+<section id="chg"><h3>10. Modifiche</h3>
+<p>Questa informativa può cambiare, per esempio alla pubblicazione di una nuova app. La data di aggiornamento è indicata in alto nella pagina.</p></section>
+
+<section id="contact"><h3>11. Contatto</h3>
+<p>Per qualsiasi domanda: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
+</div><div data-l="de">
+<div class="note ok"><strong>Kurz gesagt.</strong> MG Softwares betreibt keinen Server, der Ihre App-Daten speichert. Sie bleiben auf Ihrem Gerät und, wenn Sie es wünschen, in Ihrem eigenen Google Drive. Ich verkaufe nichts, zeige keine Werbung und erhalte weder Ihre Spielstände noch Budgets oder Wartungsprotokolle.</div>
+
+<section id="resp"><h3>1. Wer ist verantwortlich?</h3>
+<p><strong>MG Softwares</strong> ist ein privates App-Entwicklungsprojekt mit Sitz in Frankreich, betrieben von <strong>Gilles Goudelin</strong>, Privatperson.</p>
+<ul><li>Kontakt: <a data-mail href="#">contact [at] mg-softwares.fr</a></li><li>Website: <a href="https://mg-softwares.fr">https://mg-softwares.fr</a></li></ul></section>
+
+<section id="apps"><h3>2. Betroffene Apps</h3>
+<p>Diese Erklärung gilt für <strong>Gamiz</strong> (bei Google Play veröffentlicht) sowie für <strong>AutoZen</strong>, <strong>Budget Familial</strong> und <strong>VapeCraft</strong> (in Vorbereitung, noch nicht veröffentlicht) und jede künftige App unter dem Namen MG Softwares. Für noch nicht veröffentlichte Apps beschreibt diese Seite die geplante Funktionsweise.</p></section>
+
+<section id="data"><h3>3. Verarbeitete Daten und Speicherort</h3>
+<p>Jede App speichert ihre Daten <strong>lokal</strong>, im Browser- oder App-Speicher Ihres Geräts. Ich habe darauf keinen Zugriff.</p>
+<ul>
+<li><strong>Gamiz</strong>: von Ihnen eingegebene Spielernamen und Avatare, Spielverlauf und Punktestände, Einstellungen (Design, Sprache, Töne).</li>
+<li><strong>AutoZen</strong>: Fahrzeuge, Reparaturen, Wartungsverträge, Service-Erinnerungen, Kategorien und Einstellungen.</li>
+<li><strong>Budget Familial</strong>: Kategorien, Buchungen, Sparziele, Budgets und Einstellungen.</li>
+<li><strong>VapeCraft</strong>: Rezepte, Reifezeit-Tracker und Einstellungen.</li>
+</ul>
+<p>Keine dieser Daten wird an MG Softwares gesendet. Ich habe keine Benutzerkonten, keine Datenbank und keinen Anwendungsserver.</p></section>
+
+<section id="drive"><h3>4. Google Drive (optionale Funktion)</h3>
+<p>Wenn Sie Sicherung oder Synchronisierung aktivieren, fragt die App die Berechtigung bei Google an (OAuth). Sie können darauf verzichten: Die App funktioniert auch ohne.</p>
+<div class="tablewrap"><table>
+<tr><th>Angeforderte Berechtigung</th><th>Wofür</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Erstellen und Bearbeiten <strong>nur der von der App erstellten Dateien</strong> in Ihrem Drive. Die App kann Ihre anderen Dateien weder lesen noch ändern oder löschen.</td></tr>
+<tr><td><code>email</code></td><td>Anzeige der Adresse des verbundenen Google-Kontos in der App. Sie bleibt auf Ihrem Gerät und wird nicht an MG Softwares gesendet.</td></tr>
+</table></div>
+<ul>
+<li><strong>Erstellte Datei</strong>: <code>gamiz-backup.json</code> (Gamiz), <code>autozen-data.json</code> (AutoZen), <code>budget-data.json</code> (Budget Familial), <code>vape-backup.json</code> (VapeCraft).</li>
+<li><strong>Zweck</strong>: Ihre Daten sichern, auf einem anderen Gerät wiederfinden und in Gamiz eine Partie mit Bekannten teilen. Nichts weiter.</li>
+<li><strong>Zugriffstoken</strong>: werden auf Ihrem Gerät gespeichert und direkt zwischen Ihrem Gerät und Google ausgetauscht. Sie laufen nie über einen Server von MG Softwares.</li>
+<li><strong>Partie teilen (Gamiz)</strong>: Der Einladungslink enthält die Dateikennung und ein temporäres Zugriffstoken, das auf die <code>drive.file</code>-Berechtigung der App beschränkt ist. Senden Sie ihn nur an vertrauenswürdige Personen.</li>
+<li><strong>Beenden oder löschen</strong>: Trennen Sie Drive in den App-Einstellungen oder entziehen Sie den Zugriff unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Löschen Sie die Datei danach auf Wunsch in Ihrem Drive.</li>
+</ul></section>
+
+<section id="google"><h3>5. Einhaltung der Google-Richtlinie</h3>
+<p>Die Verwendung und Weitergabe von aus Google-APIs erhaltenen Informationen an andere Apps erfolgt gemäß der <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, einschließlich der Anforderungen an die eingeschränkte Nutzung (<em>Limited Use</em>).</p>
+<ul>
+<li>Google-Daten werden nur genutzt, um in der App sichtbare Funktionen bereitzustellen (Sicherung, Synchronisierung, Teilen).</li>
+<li>Sie werden weder verkauft noch an Dritte weitergegeben noch für Werbung oder Profiling verwendet.</li>
+<li>Niemand bei MG Softwares liest diese Daten: Sie erreichen mich nicht.</li>
+</ul></section>
+
+<section id="secu"><h3>6. Sicherheit</h3>
+<p>Der Austausch mit Google erfolgt über HTTPS. Da Daten und Token auf Ihrem Gerät bleiben, hängt ihr Schutz auch davon ab: Sperren Sie es und halten Sie es aktuell. Kein System ist unfehlbar, daher kann ich keine absolute Sicherheit zusagen.</p></section>
+
+<section id="keep"><h3>7. Speicherdauer</h3>
+<ul>
+<li>Lokale Daten: bis Sie sie in der App löschen oder die App deinstallieren.</li>
+<li>Google-Drive-Dateien: bleiben in Ihrem Drive, bis Sie sie löschen.</li>
+<li>E-Mails an mich: so lange, wie nötig, um zu antworten und Ihr Anliegen zu bearbeiten.</li>
+</ul></section>
+
+<section id="rights"><h3>8. Ihre Rechte</h3>
+<p>Da Ihre App-Daten bei Ihnen liegen, können Sie sie direkt in der App oder in Ihrem Drive einsehen, korrigieren, exportieren oder löschen. Für die Daten, die ich tatsächlich habe (Ihre E-Mails), haben Sie die DSGVO-Rechte auf Auskunft, Berichtigung, Löschung, Übertragbarkeit und Widerspruch: Schreiben Sie an <a data-mail href="#">contact [at] mg-softwares.fr</a>. Sie können sich auch an Ihre Datenschutzbehörde wenden (in Frankreich die <a href="https://www.cnil.fr" rel="noopener">CNIL</a>).</p></section>
+
+<section id="cookies"><h3>9. Cookies und Tracker</h3>
+<ul>
+<li><strong>Website mg-softwares.fr</strong>: Google Analytics (Google LLC) misst die Reichweite (Seitenaufrufe, Land) <strong>nur mit Ihrer Zustimmung</strong>. Ihre Wahl wird in Ihrem Browser gespeichert (Schlüssel <code>mgs_cookie_consent</code>) und ist jederzeit änderbar: <button class="lnk-btn" data-cookies type="button">Cookies verwalten</button>.</li>
+<li><strong>Apps</strong>: keine Werbe-Cookies, keine Tracker. Der Browser-Speicher (localStorage, IndexedDB) dient nur dem Betrieb der App. AutoZen kann lokale Erinnerungen anzeigen, wenn Sie dies erlauben.</li>
+</ul></section>
+
+<section id="chg"><h3>10. Änderungen</h3>
+<p>Diese Erklärung kann sich ändern, etwa bei der Veröffentlichung einer neuen App. Das Aktualisierungsdatum steht oben auf der Seite.</p></section>
+
+<section id="contact"><h3>11. Kontakt</h3>
+<p>Bei Fragen: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div>
-</body>
-</html>
+</div></main>
+<footer><div class="wrap foot">
+<div><strong>MG Softwares</strong><div class="small">© <span data-year>2026</span> · <span data-l="fr">Applications créées à titre personnel — France 🇫🇷</span><span data-l="en">Apps built as a personal project — France 🇫🇷</span><span data-l="it">App create a titolo personale — Francia 🇫🇷</span><span data-l="de">Privat entwickelte Apps — Frankreich 🇫🇷</span></div></div>
+<nav aria-label="Légal">
+<a href="privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span><span data-l="it">Privacy</span><span data-l="de">Datenschutz</span></a>
+<a href="terms.html"><span data-l="fr">CGU</span><span data-l="en">Terms</span><span data-l="it">Condizioni</span><span data-l="de">Nutzungsbedingungen</span></a>
+<a href="mentions-legales.html"><span data-l="fr">Mentions légales</span><span data-l="en">Legal notice</span><span data-l="it">Note legali</span><span data-l="de">Impressum</span></a>
+<a href="https://fr.linkedin.com/in/gilles-goudelin-a54a8198" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+<button class="lnk" data-cookies type="button"><span data-l="fr">Cookies</span><span data-l="en">Cookies</span><span data-l="it">Cookie</span><span data-l="de">Cookies</span></button>
+</nav></div></footer>
+<script src="site.js"></script>
+</body></html>
