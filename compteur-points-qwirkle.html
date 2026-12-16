@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr" data-fronly>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Compteur de points Qwirkle : règles du score et appli</title>
+<meta name="description" content="Comment compter les points au Qwirkle : une ligne = un point par tuile, bonus du Qwirkle, bonus de fin de partie. Avec un compteur gratuit.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FFF6E5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14152B" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://mg-softwares.fr/compteur-points-qwirkle.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MG Softwares">
+<meta property="og:title" content="Compteur de points Qwirkle : règles du score et appli"><meta property="og:description" content="Comment compter les points au Qwirkle : une ligne = un point par tuile, bonus du Qwirkle, bonus de fin de partie. Avec un compteur gratuit.">
+<meta property="og:url" content="https://mg-softwares.fr/compteur-points-qwirkle.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://mg-softwares.fr/og-gamiz.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Gamiz, calculateur de scores gratuit : tableau de scores avec quatre joueurs">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Compteur de points Qwirkle : règles du score et appli"><meta name="twitter:description" content="Comment compter les points au Qwirkle : une ligne = un point par tuile, bonus du Qwirkle, bonus de fin de partie. Avec un compteur gratuit."><meta name="twitter:image" content="https://mg-softwares.fr/og-gamiz.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style>[data-l]{display:none}html[lang="fr"] [data-l="fr"],html[lang="en"] [data-l="en"],html[lang="it"] [data-l="it"],html[lang="de"] [data-l="de"]{display:revert}</style>
+<link rel="stylesheet" href="site.css">
+<script>(function(){try{var t=localStorage.getItem('mgs_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Compteur de points Qwirkle : règles du score et appli", "url": "https://mg-softwares.fr/compteur-points-qwirkle.html", "inLanguage": "fr", "description": "Comment compter les points au Qwirkle : une ligne = un point par tuile, bonus du Qwirkle, bonus de fin de partie. Avec un compteur gratuit.", "dateModified": "2026-12-16", "isPartOf": {"@type": "WebSite", "name": "MG Softwares", "url": "https://mg-softwares.fr/"}, "about": {"@type": "SoftwareApplication", "name": "Gamiz", "url": "https://mg-softwares.fr/gamiz.html"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mg-softwares.fr/"}, {"@type": "ListItem", "position": 2, "name": "Gamiz", "item": "https://mg-softwares.fr/gamiz.html"}, {"@type": "ListItem", "position": 3, "name": "Qwirkle", "item": "https://mg-softwares.fr/compteur-points-qwirkle.html"}]}]</script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html" aria-label="MG Softwares"><i>MG</i><span>Softwares</span></a>
+<nav class="menu" id="menu" aria-label="Menu">
+<a href="gamiz.html">Gamiz</a>
+<a href="index.html#apps"><span data-l="fr">Apps</span><span data-l="en">Apps</span><span data-l="it">App</span><span data-l="de">Apps</span></a>
+<a href="index.html#about"><span data-l="fr">À propos</span><span data-l="en">About</span><span data-l="it">Chi sono</span><span data-l="de">Über mich</span></a>
+<a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="en">Contact</span><span data-l="it">Contatto</span><span data-l="de">Kontakt</span></a>
+</nav>
+<div class="tools">
+<select class="pill lang" id="lang" aria-label="Langue / Language">
+<option value="fr">FR</option><option value="en">EN</option><option value="it">IT</option><option value="de">DE</option></select>
+<button class="pill" id="theme" type="button" aria-label="Thème / Theme">🌓</button>
+<button class="pill burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></div></header>
+<main class="game"><div class="wrap">
+<p class="small crumb"><a href="index.html">Accueil</a> › <a href="gamiz.html">Gamiz</a> › Qwirkle</p>
+<span class="badge">🔷 Règles et décompte</span>
+<h1>Compter les points au <mark>Qwirkle</mark></h1>
+<p class="lead">Au Qwirkle, on marque à chaque tour des points selon les lignes que forment les tuiles posées. Un tour peut rapporter peu, ou beaucoup si vous réussissez un Qwirkle.</p>
+<div class="cta-row"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.gamizmgsoftwares.app" target="_blank" rel="noopener">▶ <span data-l="fr">Télécharger sur Google Play</span><span data-l="en">Get it on Google Play</span><span data-l="it">Scarica su Google Play</span><span data-l="de">Bei Google Play laden</span></a><a class="btn alt" href="gamiz.html">Découvrir Gamiz</a></div>
+<h2>Comment on marque les points</h2><p>Pour chaque ligne dans laquelle vous avez posé au moins une tuile, vous marquez un point par tuile de la ligne, y compris les tuiles déjà sur la table.</p>
+<ul>
+<li>Si une tuile appartient à deux lignes (une horizontale et une verticale), elle compte dans les deux.</li>
+<li><b>Qwirkle :</b> une ligne de 6 tuiles rapporte 6 points de bonus, en plus des 6 points de la ligne, soit 12.</li>
+<li><b>Fin de partie :</b> le joueur qui vide sa main quand la pioche est épuisée gagne 6 points de bonus.</li>
+</ul><h2>Exemples</h2><div class="note"><b>Quelques tours</b><p style="margin:.6em 0 0"><b>Une ligne de 4 :</b> vous prolongez une ligne de 3 tuiles : 4 points.</p>
+<p style="margin:.6em 0 0"><b>Deux lignes à la fois :</b> votre tuile forme une ligne de 3 à l’horizontale et une ligne de 2 à la verticale : 3 + 2 = 5 points.</p>
+<p style="margin:.6em 0 0"><b>Un Qwirkle :</b> vous complétez une ligne de 6 : 6 + 6 = 12 points.</p></div><h2>Nos conseils</h2><ul>
+<li>Annoncez le score du tour avant de piocher : une erreur est plus facile à corriger à ce moment-là.</li>
+<li>Gardez en tête les Qwirkle possibles : un seul tour peut changer la partie.</li>
+<li>N’oubliez pas le bonus de 6 points du joueur qui termine.</li>
+</ul>
+<h2>Compter Qwirkle avec Gamiz</h2>
+<div class="note ok"><p style="margin:0">Qwirkle fait partie des 16 jeux de Gamiz, et c’est celui que vous voyez sur la page d’accueil. Saisissez les points de chaque tour, et le classement se met à jour tout de suite. Vous pouvez annuler la dernière saisie, et les statistiques gardent la trace des victoires.</p></div>
+<div class="cta-row"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.gamizmgsoftwares.app" target="_blank" rel="noopener">▶ <span data-l="fr">Télécharger sur Google Play</span><span data-l="en">Get it on Google Play</span><span data-l="it">Scarica su Google Play</span><span data-l="de">Bei Google Play laden</span></a></div>
+<h2>Questions fréquentes</h2>
+<details><summary><span>Combien de tuiles contient le Qwirkle ?</span></summary><p>108 tuiles : 6 couleurs, 6 formes, 3 exemplaires de chacune.</p></details><details><summary><span>Combien de joueurs ?</span></summary><p>De 2 à 4 joueurs.</p></details><details><summary><span>Comment garder le score de plusieurs parties ?</span></summary><p>Avec Gamiz : l’historique et les statistiques gardent vos parties.</p></details>
+<h2>Autres jeux</h2>
+<div class="chips"><a class="chip" href="compteur-points-skyjo.html"><span aria-hidden="true">🃏</span>Skyjo</a><a class="chip" href="compteur-points-uno.html"><span aria-hidden="true">🎴</span>UNO</a><a class="chip" href="compteur-points-tarot.html"><span aria-hidden="true">🔮</span>Tarot</a><a class="chip" href="feuille-de-score-yams.html"><span aria-hidden="true">🎲</span>Yams</a><a class="chip" href="compteur-points-molkky.html"><span aria-hidden="true">🪵</span>Mölkky</a><a class="chip" href="compteur-points-petanque.html"><span aria-hidden="true">⚪</span>Pétanque</a><a class="chip" href="compteur-points-flechettes.html"><span aria-hidden="true">🎯</span>Fléchettes</a></div>
+<p class="small" style="margin-top:28px">Ce guide résume les règles courantes pour compter les points. En cas de doute, la règle de votre boîte fait foi. Les noms des jeux appartiennent à leurs éditeurs respectifs, qui ne sont pas affiliés à MG Softwares.</p>
+</div></main>
+<footer><div class="wrap foot">
+<div><strong>MG Softwares</strong><div class="small">© <span data-year>2026</span> · <span data-l="fr">Applications créées à titre personnel — France 🇫🇷</span><span data-l="en">Apps built as a personal project — France 🇫🇷</span><span data-l="it">App create a titolo personale — Francia 🇫🇷</span><span data-l="de">Privat entwickelte Apps — Frankreich 🇫🇷</span></div></div>
+<nav aria-label="Légal">
+<a href="privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span><span data-l="it">Privacy</span><span data-l="de">Datenschutz</span></a>
+<a href="terms.html"><span data-l="fr">CGU</span><span data-l="en">Terms</span><span data-l="it">Condizioni</span><span data-l="de">Nutzungsbedingungen</span></a>
+<a href="mentions-legales.html"><span data-l="fr">Mentions légales</span><span data-l="en">Legal notice</span><span data-l="it">Note legali</span><span data-l="de">Impressum</span></a>
+<a href="https://fr.linkedin.com/in/gilles-goudelin-a54a8198" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+<button class="lnk" data-cookies type="button"><span data-l="fr">Cookies</span><span data-l="en">Cookies</span><span data-l="it">Cookie</span><span data-l="de">Cookies</span></button>
+</nav></div></footer>
+<script src="site.js"></script>
+</body></html>

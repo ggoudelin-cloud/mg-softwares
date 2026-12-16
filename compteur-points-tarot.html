@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" data-fronly>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Compter les points au Tarot : contrat, bouts, primes</title>
+<meta name="description" content="Comment compter les points au Tarot à 4 ou 5 joueurs : valeur des cartes, contrat selon les bouts, multiplicateurs, primes. Exemples chiffrés.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FFF6E5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14152B" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://mg-softwares.fr/compteur-points-tarot.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MG Softwares">
+<meta property="og:title" content="Compter les points au Tarot : contrat, bouts, primes"><meta property="og:description" content="Comment compter les points au Tarot à 4 ou 5 joueurs : valeur des cartes, contrat selon les bouts, multiplicateurs, primes. Exemples chiffrés.">
+<meta property="og:url" content="https://mg-softwares.fr/compteur-points-tarot.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://mg-softwares.fr/og-gamiz.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Gamiz, calculateur de scores gratuit : tableau de scores avec quatre joueurs">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Compter les points au Tarot : contrat, bouts, primes"><meta name="twitter:description" content="Comment compter les points au Tarot à 4 ou 5 joueurs : valeur des cartes, contrat selon les bouts, multiplicateurs, primes. Exemples chiffrés."><meta name="twitter:image" content="https://mg-softwares.fr/og-gamiz.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<style>[data-l]{display:none}html[lang="fr"] [data-l="fr"],html[lang="en"] [data-l="en"],html[lang="it"] [data-l="it"],html[lang="de"] [data-l="de"]{display:revert}</style>
+<link rel="stylesheet" href="site.css">
+<script>(function(){try{var t=localStorage.getItem('mgs_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Compter les points au Tarot : contrat, bouts, primes", "url": "https://mg-softwares.fr/compteur-points-tarot.html", "inLanguage": "fr", "description": "Comment compter les points au Tarot à 4 ou 5 joueurs : valeur des cartes, contrat selon les bouts, multiplicateurs, primes. Exemples chiffrés.", "dateModified": "2026-12-16", "isPartOf": {"@type": "WebSite", "name": "MG Softwares", "url": "https://mg-softwares.fr/"}, "about": {"@type": "SoftwareApplication", "name": "Gamiz", "url": "https://mg-softwares.fr/gamiz.html"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mg-softwares.fr/"}, {"@type": "ListItem", "position": 2, "name": "Gamiz", "item": "https://mg-softwares.fr/gamiz.html"}, {"@type": "ListItem", "position": 3, "name": "Tarot", "item": "https://mg-softwares.fr/compteur-points-tarot.html"}]}]</script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html" aria-label="MG Softwares"><i>MG</i><span>Softwares</span></a>
+<nav class="menu" id="menu" aria-label="Menu">
+<a href="gamiz.html">Gamiz</a>
+<a href="index.html#apps"><span data-l="fr">Apps</span><span data-l="en">Apps</span><span data-l="it">App</span><span data-l="de">Apps</span></a>
+<a href="index.html#about"><span data-l="fr">À propos</span><span data-l="en">About</span><span data-l="it">Chi sono</span><span data-l="de">Über mich</span></a>
+<a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="en">Contact</span><span data-l="it">Contatto</span><span data-l="de">Kontakt</span></a>
+</nav>
+<div class="tools">
+<select class="pill lang" id="lang" aria-label="Langue / Language">
+<option value="fr">FR</option><option value="en">EN</option><option value="it">IT</option><option value="de">DE</option></select>
+<button class="pill" id="theme" type="button" aria-label="Thème / Theme">🌓</button>
+<button class="pill burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+</div></div></header>
+<main class="game"><div class="wrap">
+<p class="small crumb"><a href="index.html">Accueil</a> › <a href="gamiz.html">Gamiz</a> › Tarot</p>
+<span class="badge">🔮 Règles et décompte</span>
+<h1>Compter les points au <mark>Tarot</mark></h1>
+<p class="lead">Au Tarot, le score d’une donne dépend du contrat pris, du nombre de bouts et de l’écart entre les points du preneur et ceux qu’il devait faire. Voici la méthode, avec des exemples.</p>
+<div class="cta-row"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.gamizmgsoftwares.app" target="_blank" rel="noopener">▶ <span data-l="fr">Télécharger sur Google Play</span><span data-l="en">Get it on Google Play</span><span data-l="it">Scarica su Google Play</span><span data-l="de">Bei Google Play laden</span></a><a class="btn alt" href="gamiz.html">Découvrir Gamiz</a></div>
+<h2>1. Compter les points du preneur</h2>
+<p>Un jeu complet vaut 91 points. Le preneur additionne la valeur de ses cartes, celles de sa pile plus le chien.</p><table class="gtable"><thead><tr><th>Carte</th><th>Points</th></tr></thead><tbody><tr><td>Roi</td><td>4,5</td></tr><tr><td>Dame</td><td>3,5</td></tr><tr><td>Cavalier</td><td>2,5</td></tr><tr><td>Valet</td><td>1,5</td></tr><tr><td>Bout (Excuse, 21, Petit)</td><td>4,5</td></tr><tr><td>Autres cartes</td><td>0,5</td></tr></tbody></table>
+<p class="small">En pratique, on compte les cartes par paquets de deux ou trois pour arriver à un total.</p><h2>2. Le contrat selon les bouts</h2><p>Le nombre de bouts détenus par le preneur fixe les points qu’il doit atteindre.</p><table class="gtable"><thead><tr><th>Bouts</th><th>Points à faire</th></tr></thead><tbody><tr><td>3 bouts</td><td>36</td></tr><tr><td>2 bouts</td><td>41</td></tr><tr><td>1 bout</td><td>51</td></tr><tr><td>0 bout</td><td>56</td></tr></tbody></table><h2>3. Le calcul du score</h2><p>L’écart est la différence entre les points du preneur et le contrat. Le score de base est <b>(25 + écart) × multiplicateur</b>, où l’écart est pris sans le signe.</p><table class="gtable"><thead><tr><th>Contrat</th><th>Multiplicateur</th></tr></thead><tbody><tr><td>Prise (petite)</td><td>× 1</td></tr><tr><td>Garde</td><td>× 2</td></tr><tr><td>Garde sans le chien</td><td>× 4</td></tr><tr><td>Garde contre le chien</td><td>× 6</td></tr></tbody></table>
+<p>Si le contrat est réussi, le preneur marque ; sinon ce sont les défenseurs. À 4 joueurs, le preneur reçoit trois fois le score (ou perd trois fois) et chacun des trois défenseurs prend l’inverse une fois. À 5 joueurs, le preneur marque 2 parts, son partenaire (le roi appelé) 1 part et chaque défenseur perd 1 part ; si le preneur s’est appelé lui-même, il marque 4 parts.</p><h2>4. Les primes</h2><ul>
+<li><b>Petit au bout :</b> 10 points, ajoutés à l’écart avant la multiplication, pour le camp qui le réussit.</li>
+<li><b>Poignée :</b> 20 points (simple), 30 (double) ou 40 (triple), ajoutés après la multiplication. À 4 joueurs, il faut 10, 13 ou 15 atouts.</li>
+<li><b>Chelem :</b> 400 points annoncé et réussi, 200 non annoncé mais réussi, −200 annoncé et manqué.</li>
+</ul><h2>Exemples chiffrés</h2><div class="note"><b>Garde réussie, à 4 joueurs</b><p style="margin:.6em 0 0">Le preneur a 2 bouts : il doit faire 41. Il en fait 50, l’écart est de +9. Garde, multiplicateur 2 : (25 + 9) × 2 = 68.</p>
+<p style="margin:.6em 0 0"><b>Résultat :</b> preneur +204 (68 × 3), chaque défenseur −68.</p></div><div class="note"><b>Garde sans le chien manquée</b><p style="margin:.6em 0 0">Le preneur a 1 bout : il doit faire 51. Il en fait 46, l’écart est de −5. Multiplicateur 4 : (25 + 5) × 4 = 120.</p>
+<p style="margin:.6em 0 0"><b>Résultat :</b> preneur −360 (120 × 3), chaque défenseur +120.</p></div>
+<h2>Compter Tarot avec Gamiz</h2>
+<div class="note ok"><p style="margin:0">Le Tarot fait partie des 16 jeux de Gamiz. Une fois le score de la donne calculé, saisissez-le : Gamiz tient le cumul, le classement en direct et l’historique de vos donnes, avec des joueurs que vous retrouvez à chaque soirée.</p></div>
+<div class="cta-row"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.gamizmgsoftwares.app" target="_blank" rel="noopener">▶ <span data-l="fr">Télécharger sur Google Play</span><span data-l="en">Get it on Google Play</span><span data-l="it">Scarica su Google Play</span><span data-l="de">Bei Google Play laden</span></a></div>
+<h2>Questions fréquentes</h2>
+<details><summary><span>Combien vaut un jeu de Tarot en points ?</span></summary><p>Un jeu complet vaut 91 points.</p></details><details><summary><span>Que se passe-t-il si le preneur fait exactement son contrat ?</span></summary><p>L’écart est nul : le score de base est de 25 points, multiplié par le coefficient du contrat.</p></details><details><summary><span>Peut-on suivre un Tarot à 5 joueurs ?</span></summary><p>Oui. Gamiz garde le cumul de chaque joueur, quelle que soit la façon dont vous répartissez les parts.</p></details>
+<h2>Autres jeux</h2>
+<div class="chips"><a class="chip" href="compteur-points-skyjo.html"><span aria-hidden="true">🃏</span>Skyjo</a><a class="chip" href="compteur-points-uno.html"><span aria-hidden="true">🎴</span>UNO</a><a class="chip" href="feuille-de-score-yams.html"><span aria-hidden="true">🎲</span>Yams</a><a class="chip" href="compteur-points-molkky.html"><span aria-hidden="true">🪵</span>Mölkky</a><a class="chip" href="compteur-points-petanque.html"><span aria-hidden="true">⚪</span>Pétanque</a><a class="chip" href="compteur-points-flechettes.html"><span aria-hidden="true">🎯</span>Fléchettes</a><a class="chip" href="compteur-points-qwirkle.html"><span aria-hidden="true">🔷</span>Qwirkle</a></div>
+<p class="small" style="margin-top:28px">Ce guide résume les règles courantes pour compter les points. En cas de doute, la règle de votre boîte fait foi. Les noms des jeux appartiennent à leurs éditeurs respectifs, qui ne sont pas affiliés à MG Softwares.</p>
+</div></main>
+<footer><div class="wrap foot">
+<div><strong>MG Softwares</strong><div class="small">© <span data-year>2026</span> · <span data-l="fr">Applications créées à titre personnel — France 🇫🇷</span><span data-l="en">Apps built as a personal project — France 🇫🇷</span><span data-l="it">App create a titolo personale — Francia 🇫🇷</span><span data-l="de">Privat entwickelte Apps — Frankreich 🇫🇷</span></div></div>
+<nav aria-label="Légal">
+<a href="privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span><span data-l="it">Privacy</span><span data-l="de">Datenschutz</span></a>
+<a href="terms.html"><span data-l="fr">CGU</span><span data-l="en">Terms</span><span data-l="it">Condizioni</span><span data-l="de">Nutzungsbedingungen</span></a>
+<a href="mentions-legales.html"><span data-l="fr">Mentions légales</span><span data-l="en">Legal notice</span><span data-l="it">Note legali</span><span data-l="de">Impressum</span></a>
+<a href="https://fr.linkedin.com/in/gilles-goudelin-a54a8198" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+<button class="lnk" data-cookies type="button"><span data-l="fr">Cookies</span><span data-l="en">Cookies</span><span data-l="it">Cookie</span><span data-l="de">Cookies</span></button>
+</nav></div></footer>
+<script src="site.js"></script>
+</body></html>
