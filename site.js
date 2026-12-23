@@ -40,6 +40,9 @@
   var em=[99,111,110,116,97,99,116,64,109,103,45,115,111,102,116,119,97,114,101,115,46,102,114].map(function(c){return String.fromCharCode(c);}).join('');
   document.querySelectorAll('[data-mail]').forEach(function(a){a.href='mailto:'+em;a.textContent=em;});
 
+  /* ── impression ── */
+  document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.print();});});
+
   /* ── année ── */
   document.querySelectorAll('[data-year]').forEach(function(n){n.textContent=new Date().getFullYear();});
 

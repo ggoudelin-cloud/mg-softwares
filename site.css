@@ -208,3 +208,33 @@ a.chip small{opacity:1}
 a.card.guide{display:block;text-decoration:none;color:var(--ink)}
 a.card.guide:hover{transform:translate(-2px,-2px)}
 html[data-fronly] #lang{display:none}
+
+/* ───────── feuilles de score à imprimer ───────── */
+.sheet{margin:26px 0;background:#fff;color:#111;border:3px solid var(--line);border-radius:18px;padding:18px;box-shadow:6px 6px 0 var(--shadow)}
+.sheet-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;font-size:1.05rem}
+.sheet-table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;color:#111}
+.sheet-table th,.sheet-table td{border:1.5px solid #222;padding:0 6px;height:34px;text-align:center}
+.sheet-table th{background:#f3ead7;font-weight:800}
+.sheet-table th.rl{width:64px;background:#f3ead7;text-align:left;padding-left:8px}
+.sheet-table th.sub{height:24px;font-size:.78rem}
+.sheet-table th.grp{min-width:78px}
+.sheet-table tr.tot th,.sheet-table tr.tot td{background:#efe3c6;font-weight:900}
+.sheet-foot{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;align-items:center;margin-top:14px;font-size:.9rem}
+.sheet-foot ul{margin:.3em 0 0;padding-left:1.2em}.sheet-foot li{margin:.15em 0}
+.sheet-foot .gz{display:flex;gap:12px;align-items:center;border:2px dashed #222;border-radius:12px;padding:8px 12px}
+.qr{width:78px;height:78px;flex:none}.qr svg{width:100%;height:100%}
+button.btn[data-print]{font-family:var(--font)}
+@media print{
+  @page{size:A4;margin:10mm}
+  html,body{background:#fff!important;background-image:none!important;color:#000}
+  .noprint,.nav,footer,#ck,.float{display:none!important}
+  .game{padding:0}.game .wrap{max-width:none;width:100%}
+  .sheet{border:0;box-shadow:none;padding:0;margin:0;border-radius:0}
+  .sheet-table{min-width:0;font-size:10pt}
+  .sheet-table th,.sheet-table td{height:8.2mm}
+  .sheet-table th{background:#eee!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet-table tr.tot th,.sheet-table tr.tot td{background:#ddd!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet-foot{break-inside:avoid;font-size:9.5pt}
+}
+.sheet .tablewrap{overflow-x:auto!important;max-width:100%}
+.sheet-table.yams th.rl{width:190px;white-space:nowrap}
