@@ -1,7 +1,7 @@
 /* MG Softwares — comportement du site (langue, thème, menu, plateau animé, cookies) */
 (function(){
   'use strict';
-  var LANGS=['fr','en','it','de'];
+  var LANGS=['fr','en','it','de','es','pt','nl','pl'];
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
   function curLang(){var l=document.documentElement.lang;return LANGS.indexOf(l)>-1?l:'fr';}
 
@@ -14,6 +14,7 @@
     var t=document.documentElement.getAttribute('data-title-'+l);if(t)document.title=t;
     var d=document.documentElement.getAttribute('data-desc-'+l);
     var m=document.querySelector('meta[name="description"]');if(d&&m)m.setAttribute('content',d);
+    var q=document.getElementById('q');if(q){q.placeholder=q.getAttribute('data-ph').split('|')[LANGS.indexOf(l)];filter();}
     renderCookieText();
   }
   var sel=document.getElementById('lang');
@@ -21,11 +22,14 @@
 
   /* ── thème ── */
   var tb=document.getElementById('theme');
-  function applyTheme(t){if(t)document.documentElement.setAttribute('data-theme',t);else document.documentElement.removeAttribute('data-theme');}
-  (function(){var t=store('mgs_theme');if(t==='light'||t==='dark')applyTheme(t);})();
+  function applyTheme(t){
+    document.documentElement.setAttribute('data-theme',t);
+    var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#FFF8EC':'#0F1026');
+    if(tb)tb.textContent=t==='light'?'🌙':'☀️';
+  }
+  applyTheme(store('mgs_theme')==='light'?'light':'dark');  /* sombre par défaut */
   if(tb)tb.addEventListener('click',function(){
     var cur=document.documentElement.getAttribute('data-theme');
-    if(!cur)cur=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
     var nx=cur==='dark'?'light':'dark';applyTheme(nx);store('mgs_theme',nx);
   });
 
@@ -84,7 +88,11 @@
     fr:{t:"🍪 Mesure d'audience",p:"Ce site peut utiliser Google Analytics pour mesurer l'audience (pages vues, pays), uniquement si vous l'acceptez. Aucune publicité, aucune revente de données.",ok:"Accepter",no:"Refuser"},
     en:{t:"🍪 Audience measurement",p:"This site can use Google Analytics to measure audience (page views, country), only if you accept. No advertising, no data resale.",ok:"Accept",no:"Decline"},
     it:{t:"🍪 Misurazione del pubblico",p:"Questo sito può usare Google Analytics per misurare il pubblico (pagine viste, paese), solo se accettate. Nessuna pubblicità, nessuna rivendita di dati.",ok:"Accetta",no:"Rifiuta"},
-    de:{t:"🍪 Reichweitenmessung",p:"Diese Website kann Google Analytics zur Reichweitenmessung (Seitenaufrufe, Land) nutzen, nur mit Ihrer Zustimmung. Keine Werbung, kein Datenverkauf.",ok:"Akzeptieren",no:"Ablehnen"}
+    de:{t:"🍪 Reichweitenmessung",p:"Diese Website kann Google Analytics zur Reichweitenmessung (Seitenaufrufe, Land) nutzen, nur mit Ihrer Zustimmung. Keine Werbung, kein Datenverkauf.",ok:"Akzeptieren",no:"Ablehnen"},
+    es:{t:"🍪 Medición de audiencia",p:"Este sitio puede usar Google Analytics para medir la audiencia (páginas vistas, país), solo si lo aceptas. Sin anuncios y sin reventa de datos.",ok:"Aceptar",no:"Rechazar"},
+    pt:{t:"🍪 Medição de audiência",p:"Este site pode usar o Google Analytics para medir a audiência (páginas vistas, país), somente se você aceitar. Sem anúncios e sem revenda de dados.",ok:"Aceitar",no:"Recusar"},
+    nl:{t:"🍪 Bezoekersmeting",p:"Deze site kan Google Analytics gebruiken om het bezoek te meten (paginaweergaven, land), alleen als je dat accepteert. Geen reclame, geen verkoop van gegevens.",ok:"Accepteren",no:"Weigeren"},
+    pl:{t:"🍪 Pomiar oglądalności",p:"Ta strona może używać Google Analytics do pomiaru oglądalności (odsłony, kraj), tylko za Twoją zgodą. Bez reklam i bez odsprzedaży danych.",ok:"Akceptuję",no:"Odrzucam"}
   };
   function getC(){try{var o=JSON.parse(store(KEY)||'null');return o&&o.version===VER?o.value:null;}catch(e){return null;}}
   function setC(v){store(KEY,JSON.stringify({value:v,version:VER,date:new Date().toISOString()}));}
@@ -111,5 +119,41 @@
   document.querySelectorAll('[data-cookies]').forEach(function(n){n.addEventListener('click',window.mgsCookies);});
   var c=getC();if(c==='accepted')loadGA();else if(c===null)showBanner();
 
+  /* ── recherche d'un jeu (page des règles) ── */
+  function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function filter(){
+    var q=document.getElementById('q');if(!q)return;
+    var v=norm(q.value.trim()),n=0,l=curLang();
+    document.querySelectorAll('.hub a.guide,.hub .chips a.chip').forEach(function(a){
+      var h=a.querySelector('h3')||a,c=h.querySelector('[data-l="'+l+'"]'),f=h.querySelector('[data-l="fr"]');
+      var ok=norm((c?c.textContent+' '+f.textContent:h.textContent)).indexOf(v)>-1;
+      a.hidden=!ok;if(ok)n++;
+    });
+    document.getElementById('noresult').hidden=n>0;
+  }
+  var qi=document.getElementById('q');if(qi)qi.addEventListener('input',filter);
+
+  /* ── galerie de captures ── */
+  var strip=document.getElementById('strip');
+  document.querySelectorAll('[data-strip]').forEach(function(b){b.addEventListener('click',function(){
+    strip.scrollBy({left:+b.getAttribute('data-strip')*strip.clientWidth*.7,behavior:'smooth'});
+  });});
+
+  /* ── dé de la page 404 ── */
+  var die=document.querySelector('[data-die]');
+  if(die){
+    var FACES=[[4],[0,8],[0,4,8],[0,2,6,8],[0,2,4,6,8],[0,2,3,5,6,8]],dots=die.querySelectorAll('i');
+    var show=function(){var f=FACES[Math.floor(Math.random()*6)];dots.forEach(function(d,i){d.classList.toggle('on',f.indexOf(i)>-1);});};
+    show();
+    die.addEventListener('click',function(){die.classList.remove('roll');void die.offsetWidth;die.classList.add('roll');setTimeout(show,320);});
+  }
+
+  /* ── retour en haut ── */
+  var up=document.createElement('button');up.id='top';up.type='button';up.textContent='↑';up.setAttribute('aria-label','↑');document.body.appendChild(up);
+  up.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  addEventListener('scroll',function(){up.classList.toggle('on',scrollY>900);},{passive:true});
+
   setLang(curLang(),false);
+  /* ancre (#drive…) : viser la section de la langue affichée */
+  if(location.hash.length>1){[].some.call(document.querySelectorAll('[id="'+location.hash.slice(1).replace(/[^\w-]/g,'')+'"]'),function(n){if(n.getClientRects().length){n.scrollIntoView({behavior:'instant'});return true;}});}
 })();
