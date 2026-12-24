@@ -135,6 +135,10 @@ summary::after{content:"+";font-size:1.4rem;line-height:1}
 details[open] summary::after{content:"–"}
 details p{padding:0 20px 18px;margin:0;color:var(--muted)}
 
+/* aperçus des widgets (page Gamiz) */
+.widgets{display:grid;gap:18px;justify-items:center}
+.widgets img{width:min(400px,100%);height:auto;filter:drop-shadow(6px 6px 0 var(--shadow))}
+
 /* ───────── pied de page ───────── */
 footer{border-top:3px solid var(--line);background:var(--bg2);padding:34px 0 40px;margin-top:20px}
 .foot{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;align-items:center}
