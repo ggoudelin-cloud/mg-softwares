@@ -42,7 +42,7 @@
 <p class="small"><b><span data-l="fr">Dernière mise à jour : 25 décembre 2026</span><span data-l="en">Last updated: 25 December 2026</span><span data-l="it">Ultimo aggiornamento: 25 dicembre 2026</span><span data-l="de">Letzte Aktualisierung: 25. Dezember 2026</span><span data-l="es">Última actualización: 25 de diciembre de 2026</span><span data-l="pt">Última atualização: 25 de dezembro de 2026</span><span data-l="nl">Laatst bijgewerkt: 25 december 2026</span><span data-l="pl">Ostatnia aktualizacja: 25 grudnia 2026 r.</span></b></p>
 <p class="lead"><span data-l="fr">Applicable à toutes les applications MG Softwares et au site mg-softwares.fr</span><span data-l="en">Applies to all MG Softwares apps and the mg-softwares.fr website</span><span data-l="it">Valida per tutte le app MG Softwares e per il sito mg-softwares.fr</span><span data-l="de">Gilt für alle MG-Softwares-Apps und die Website mg-softwares.fr</span><span data-l="es">Aplicable a todas las aplicaciones de MG Softwares y al sitio mg-softwares.fr</span><span data-l="pt">Aplicável a todos os aplicativos da MG Softwares e ao site mg-softwares.fr</span><span data-l="nl">Van toepassing op alle apps van MG Softwares en op de site mg-softwares.fr</span><span data-l="pl">Dotyczy wszystkich aplikacji MG Softwares i strony mg-softwares.fr</span></p>
 <div data-l="fr">
-<div class="note ok"><strong>L'essentiel.</strong> MG Softwares n'a aucun serveur qui stocke les données de vos applications. Elles restent sur votre appareil et, si vous le décidez, dans votre propre Google Drive. Je ne vends rien, je n'affiche aucune publicité et je ne reçois pas le contenu de vos parties, budgets ou carnets d'entretien.</div>
+<div class="note ok"><strong>L'essentiel.</strong> MG Softwares n'a aucun serveur qui stocke les données de vos applications. Elles restent sur votre appareil et, si vous le décidez, dans votre propre Google Drive. Seule exception : le partage par lien de Gamiz, facultatif (point 4). Je ne vends rien, je n'affiche aucune publicité et je ne reçois pas le contenu de vos parties, budgets ou carnets d'entretien.</div>
 
 <section id="resp"><h3>1. Qui est responsable ?</h3>
 <p><strong>MG Softwares</strong> est un projet personnel de développement d'applications, basé en France, édité par <strong>Gilles Goudelin</strong>, particulier.</p>
@@ -60,20 +60,20 @@
 <li><strong>Budget Familial</strong> : catégories, transactions, objectifs d'épargne, budgets et préférences.</li>
 <li><strong>VapeCraft</strong> : recettes, suivi de maturation (steep) et préférences.</li>
 </ul>
-<p>Aucune de ces données n'est envoyée à MG Softwares. Je n'ai ni compte utilisateur, ni base de données, ni serveur applicatif.</p></section>
+<p>Aucune de ces données n'est envoyée à MG Softwares. Seule exception : si vous utilisez le partage par lien de Gamiz, un relais conserve votre e-mail et un jeton d'accès durable, comme expliqué au point 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (fonction facultative)</h3>
 <p>Si vous activez la sauvegarde ou la synchronisation, l'application vous demande l'autorisation de Google (OAuth). Vous pouvez ne jamais l'activer : l'application fonctionne sans.</p>
 <div class="tablewrap"><table>
 <tr><th>Autorisation demandée</th><th>À quoi elle sert</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Créer et modifier <strong>uniquement les fichiers créés par l'application</strong> dans votre Drive. L'application ne peut ni lire, ni modifier, ni supprimer vos autres fichiers.</td></tr>
-<tr><td><code>email</code></td><td>Afficher dans l'application l'adresse du compte Google connecté. Elle est conservée sur votre appareil et n'est pas envoyée à MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Afficher dans l'application l'adresse du compte Google connecté. Elle est conservée sur votre appareil. Elle n'est envoyée au relais de MG Softwares que si vous créez un lien de partage (voir plus bas).</td></tr>
 </table></div>
 <ul>
 <li><strong>Fichier créé</strong> : <code>gamiz-backup.json</code> pour Gamiz. Les autres applications, à leur publication, créeront leur propre fichier dédié, dans les mêmes conditions.</li>
 <li><strong>Finalité</strong> : sauvegarder vos données, les retrouver sur un autre appareil et, dans Gamiz, partager une partie avec vos proches. Rien d'autre.</li>
-<li><strong>Jetons d'accès</strong> : ils sont stockés sur votre appareil et échangés directement entre votre appareil et Google. Ils ne passent pas par un serveur de MG Softwares.</li>
-<li><strong>Partage d'une partie (Gamiz)</strong> : le lien d'invitation contient l'identifiant du fichier et un jeton d'accès temporaire limité à l'autorisation <code>drive.file</code> de l'application. Ne l'envoyez qu'à des personnes de confiance.</li>
+<li><strong>Jetons d'accès</strong> : ils sont stockés sur votre appareil et échangés directement entre votre appareil et Google. Seule exception : le partage par lien de Gamiz, ci-dessous.</li>
+<li><strong>Partage d'une partie (Gamiz)</strong> : si vous créez un lien d'invitation, Gamiz envoie à un relais de MG Softwares (hébergé chez Supabase) votre adresse e-mail Google, l'identifiant du fichier et un jeton d'accès durable limité à l'autorisation <code>drive.file</code>. Le relais les conserve et s'en sert pour donner à vos invités l'accès au fichier, jusqu'à ce que vous déconnectiez Drive. Vos parties, joueurs et photos ne passent pas par ce relais. Le lien contient l'identifiant du fichier et celui du partage : ne l'envoyez qu'à des personnes de confiance. Si vous ajoutez une personne au partage Drive, le fichier devient lisible et modifiable par toute personne qui en possède le lien ou l'identifiant.</li>
 <li><strong>Arrêter ou supprimer</strong> : déconnectez Drive dans les paramètres de l'application, ou retirez l'accès sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Supprimez ensuite le fichier dans votre Drive si vous le souhaitez.</li>
 </ul></section>
 
@@ -82,7 +82,7 @@
 <ul>
 <li>Les données Google ne sont utilisées que pour fournir les fonctions visibles dans l'application (sauvegarde, synchronisation, partage).</li>
 <li>Elles ne sont ni vendues, ni transférées à des tiers, ni utilisées pour la publicité ou le profilage.</li>
-<li>Personne chez MG Softwares ne lit ces données : elles ne me parviennent pas.</li>
+<li>Personne chez MG Softwares ne lit ces données.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Sécurité</h3>
@@ -92,6 +92,7 @@
 <ul>
 <li>Données locales : conservées jusqu'à leur suppression dans l'application ou la désinstallation.</li>
 <li>Fichiers Google Drive : conservés dans votre Drive jusqu'à ce que vous les supprimiez.</li>
+<li>Relais de partage de Gamiz : quand vous déconnectez Drive, l'application demande la suppression des informations de partage. Vous pouvez aussi me la demander par e-mail.</li>
 <li>E-mails que vous m'envoyez : conservés le temps de vous répondre et de traiter votre demande.</li>
 </ul></section>
 
@@ -110,7 +111,7 @@
 <section id="contact"><h3>11. Contact</h3>
 <p>Pour toute question : <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div><div data-l="en">
-<div class="note ok"><strong>In short.</strong> MG Softwares has no server that stores your app data. It stays on your device and, if you choose, in your own Google Drive. I sell nothing, show no ads, and I do not receive the content of your games, budgets or maintenance logs.</div>
+<div class="note ok"><strong>In short.</strong> MG Softwares has no server that stores your app data. It stays on your device and, if you choose, in your own Google Drive. The only exception is Gamiz's optional link sharing (section 4). I sell nothing, show no ads, and I do not receive the content of your games, budgets or maintenance logs.</div>
 
 <section id="resp"><h3>1. Who is responsible?</h3>
 <p><strong>MG Softwares</strong> is a personal app development project based in France, operated by <strong>Gilles Goudelin</strong>, an individual.</p>
@@ -128,20 +129,20 @@
 <li><strong>Budget Familial</strong>: categories, transactions, savings goals, budgets and preferences.</li>
 <li><strong>VapeCraft</strong>: recipes, steeping tracker and preferences.</li>
 </ul>
-<p>None of this data is sent to MG Softwares. I have no user accounts, no database and no application server.</p></section>
+<p>None of this data is sent to MG Softwares. The only exception: if you use link sharing in Gamiz, a relay stores your email address and a long-lived access token, as explained in section 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (optional feature)</h3>
 <p>If you enable backup or sync, the app asks for Google's authorization (OAuth). You can leave it off: the app works without it.</p>
 <div class="tablewrap"><table>
 <tr><th>Permission requested</th><th>What it is for</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Create and edit <strong>only the files created by the app</strong> in your Drive. The app cannot read, edit or delete your other files.</td></tr>
-<tr><td><code>email</code></td><td>Show the connected Google account's address in the app. It stays on your device and is not sent to MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Show the connected Google account's address in the app. It stays on your device. It is only sent to the MG Softwares relay if you create a sharing link (see below).</td></tr>
 </table></div>
 <ul>
 <li><strong>File created</strong>: <code>gamiz-backup.json</code> for Gamiz. The other apps, once published, will create their own dedicated file under the same conditions.</li>
 <li><strong>Purpose</strong>: back up your data, retrieve it on another device and, in Gamiz, share a game with people you know. Nothing else.</li>
-<li><strong>Access tokens</strong>: stored on your device and exchanged directly between your device and Google. They never go through an MG Softwares server.</li>
-<li><strong>Sharing a game (Gamiz)</strong>: the invitation link contains the file identifier and a temporary access token limited to the app's <code>drive.file</code> permission. Only send it to people you trust.</li>
+<li><strong>Access tokens</strong>: stored on your device and exchanged directly between your device and Google. The only exception is link sharing in Gamiz, described below.</li>
+<li><strong>Sharing a game (Gamiz)</strong>: if you create an invitation link, Gamiz sends your Google email address, the file identifier and a long-lived access token limited to the <code>drive.file</code> permission to an MG Softwares relay (hosted by Supabase). The relay stores them and uses them to give your guests access to the file until you disconnect Drive. Your games, players and photos do not go through this relay. The link contains the file identifier and the sharing identifier: only send it to people you trust. If you add a person to Drive sharing, anyone who has the file's link or identifier can read and edit it.</li>
 <li><strong>Stop or delete</strong>: disconnect Drive in the app settings, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Then delete the file from your Drive if you wish.</li>
 </ul></section>
 
@@ -150,7 +151,7 @@
 <ul>
 <li>Google data is used only to provide the features visible in the app (backup, sync, sharing).</li>
 <li>It is not sold, transferred to third parties, or used for advertising or profiling.</li>
-<li>Nobody at MG Softwares reads this data: it never reaches me.</li>
+<li>Nobody at MG Softwares reads this data.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Security</h3>
@@ -160,6 +161,7 @@
 <ul>
 <li>Local data: kept until you delete it in the app or uninstall.</li>
 <li>Google Drive files: kept in your Drive until you delete them.</li>
+<li>Gamiz sharing relay: when you disconnect Drive, the app requests deletion of the sharing information. You can also ask me to delete it by email.</li>
 <li>E-mails you send me: kept as long as needed to reply and handle your request.</li>
 </ul></section>
 
@@ -178,7 +180,7 @@
 <section id="contact"><h3>11. Contact</h3>
 <p>For any question: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div><div data-l="it">
-<div class="note ok"><strong>In sintesi.</strong> MG Softwares non ha alcun server che conservi i dati delle vostre app. Restano sul vostro dispositivo e, se lo decidete, nel vostro Google Drive. Non vendo nulla, non mostro pubblicità e non ricevo il contenuto delle vostre partite, dei budget o dei libretti di manutenzione.</div>
+<div class="note ok"><strong>In sintesi.</strong> MG Softwares non ha alcun server che conservi i dati delle vostre app. Restano sul vostro dispositivo e, se lo decidete, nel vostro Google Drive. Unica eccezione: la condivisione tramite link di Gamiz, facoltativa (punto 4). Non vendo nulla, non mostro pubblicità e non ricevo il contenuto delle vostre partite, dei budget o dei libretti di manutenzione.</div>
 
 <section id="resp"><h3>1. Chi è il responsabile?</h3>
 <p><strong>MG Softwares</strong> è un progetto personale di sviluppo di app con sede in Francia, gestito da <strong>Gilles Goudelin</strong>, privato.</p>
@@ -196,20 +198,20 @@
 <li><strong>Budget Familial</strong>: categorie, transazioni, obiettivi di risparmio, budget e preferenze.</li>
 <li><strong>VapeCraft</strong>: ricette, monitoraggio della maturazione (steep) e preferenze.</li>
 </ul>
-<p>Nessuno di questi dati viene inviato a MG Softwares. Non ho account utente, database né server applicativo.</p></section>
+<p>Nessuno di questi dati viene inviato a MG Softwares. Unica eccezione: se usate la condivisione tramite link di Gamiz, un relay conserva il vostro indirizzo e-mail e un token di accesso di lunga durata, come spiegato al punto 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (funzione facoltativa)</h3>
 <p>Se attivate il backup o la sincronizzazione, l'app chiede l'autorizzazione di Google (OAuth). Potete non attivarla mai: l'app funziona senza.</p>
 <div class="tablewrap"><table>
 <tr><th>Autorizzazione richiesta</th><th>A cosa serve</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Creare e modificare <strong>solo i file creati dall'app</strong> nel vostro Drive. L'app non può leggere, modificare o eliminare gli altri vostri file.</td></tr>
-<tr><td><code>email</code></td><td>Mostrare nell'app l'indirizzo dell'account Google collegato. Resta sul vostro dispositivo e non viene inviato a MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Mostrare nell'app l'indirizzo dell'account Google collegato. Resta sul vostro dispositivo. Viene inviato al relay di MG Softwares solo se create un link di condivisione (vedi sotto).</td></tr>
 </table></div>
 <ul>
 <li><strong>File creato</strong>: <code>gamiz-backup.json</code> per Gamiz. Le altre app, alla pubblicazione, creeranno un proprio file dedicato, alle stesse condizioni.</li>
 <li><strong>Finalità</strong>: salvare i dati, ritrovarli su un altro dispositivo e, in Gamiz, condividere una partita con i vostri cari. Nient'altro.</li>
-<li><strong>Token di accesso</strong>: conservati sul vostro dispositivo e scambiati direttamente tra il dispositivo e Google. Non passano da alcun server di MG Softwares.</li>
-<li><strong>Condivisione di una partita (Gamiz)</strong>: il link di invito contiene l'identificativo del file e un token di accesso temporaneo limitato all'autorizzazione <code>drive.file</code> dell'app. Inviatelo solo a persone di fiducia.</li>
+<li><strong>Token di accesso</strong>: conservati sul vostro dispositivo e scambiati direttamente tra il dispositivo e Google. Unica eccezione: la condivisione tramite link di Gamiz, descritta sotto.</li>
+<li><strong>Condivisione di una partita (Gamiz)</strong>: se create un link di invito, Gamiz invia a un relay di MG Softwares (ospitato da Supabase) il vostro indirizzo e-mail Google, l'identificativo del file e un token di accesso di lunga durata limitato all'autorizzazione <code>drive.file</code>. Il relay li conserva e li usa per dare ai vostri invitati l'accesso al file, finché non scollegate Drive. Partite, giocatori e foto non passano da questo relay. Il link contiene l'identificativo del file e quello della condivisione: inviatelo solo a persone di fiducia. Se aggiungete una persona alla condivisione Drive, chiunque abbia il link o l'identificativo del file può leggerlo e modificarlo.</li>
 <li><strong>Interrompere o eliminare</strong>: scollegate Drive nelle impostazioni dell'app o revocate l'accesso su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Poi eliminate il file dal vostro Drive, se volete.</li>
 </ul></section>
 
@@ -218,7 +220,7 @@
 <ul>
 <li>I dati Google sono usati solo per fornire le funzioni visibili nell'app (backup, sincronizzazione, condivisione).</li>
 <li>Non sono venduti, né trasferiti a terzi, né usati per pubblicità o profilazione.</li>
-<li>Nessuno di MG Softwares legge questi dati: non mi arrivano.</li>
+<li>Nessuno di MG Softwares legge questi dati.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Sicurezza</h3>
@@ -228,6 +230,7 @@
 <ul>
 <li>Dati locali: conservati finché non li eliminate nell'app o disinstallate.</li>
 <li>File di Google Drive: restano nel vostro Drive finché non li eliminate.</li>
+<li>Relay di condivisione di Gamiz: quando scollegate Drive, l'app richiede l'eliminazione delle informazioni di condivisione. Potete anche chiedermela per e-mail.</li>
 <li>E-mail che mi inviate: conservate il tempo necessario per rispondere e gestire la richiesta.</li>
 </ul></section>
 
@@ -246,7 +249,7 @@
 <section id="contact"><h3>11. Contatto</h3>
 <p>Per qualsiasi domanda: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div><div data-l="de">
-<div class="note ok"><strong>Kurz gesagt.</strong> MG Softwares betreibt keinen Server, der Ihre App-Daten speichert. Sie bleiben auf Ihrem Gerät und, wenn Sie es wünschen, in Ihrem eigenen Google Drive. Ich verkaufe nichts, zeige keine Werbung und erhalte weder Ihre Spielstände noch Budgets oder Wartungsprotokolle.</div>
+<div class="note ok"><strong>Kurz gesagt.</strong> MG Softwares betreibt keinen Server, der Ihre App-Daten speichert. Sie bleiben auf Ihrem Gerät und, wenn Sie es wünschen, in Ihrem eigenen Google Drive. Einzige Ausnahme ist das freiwillige Teilen per Link in Gamiz (Abschnitt 4). Ich verkaufe nichts, zeige keine Werbung und erhalte weder Ihre Spielstände noch Budgets oder Wartungsprotokolle.</div>
 
 <section id="resp"><h3>1. Wer ist verantwortlich?</h3>
 <p><strong>MG Softwares</strong> ist ein privates App-Entwicklungsprojekt mit Sitz in Frankreich, betrieben von <strong>Gilles Goudelin</strong>, Privatperson.</p>
@@ -264,20 +267,20 @@
 <li><strong>Budget Familial</strong>: Kategorien, Buchungen, Sparziele, Budgets und Einstellungen.</li>
 <li><strong>VapeCraft</strong>: Rezepte, Reifezeit-Tracker und Einstellungen.</li>
 </ul>
-<p>Keine dieser Daten wird an MG Softwares gesendet. Ich habe keine Benutzerkonten, keine Datenbank und keinen Anwendungsserver.</p></section>
+<p>Keine dieser Daten wird an MG Softwares gesendet. Einzige Ausnahme: Wenn Sie in Gamiz per Link teilen, speichert ein Relay Ihre E-Mail-Adresse und ein langlebiges Zugriffstoken, wie in Abschnitt 4 beschrieben.</p></section>
 
 <section id="drive"><h3>4. Google Drive (optionale Funktion)</h3>
 <p>Wenn Sie Sicherung oder Synchronisierung aktivieren, fragt die App die Berechtigung bei Google an (OAuth). Sie können darauf verzichten: Die App funktioniert auch ohne.</p>
 <div class="tablewrap"><table>
 <tr><th>Angeforderte Berechtigung</th><th>Wofür</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Erstellen und Bearbeiten <strong>nur der von der App erstellten Dateien</strong> in Ihrem Drive. Die App kann Ihre anderen Dateien weder lesen noch ändern oder löschen.</td></tr>
-<tr><td><code>email</code></td><td>Anzeige der Adresse des verbundenen Google-Kontos in der App. Sie bleibt auf Ihrem Gerät und wird nicht an MG Softwares gesendet.</td></tr>
+<tr><td><code>email</code></td><td>Anzeige der Adresse des verbundenen Google-Kontos in der App. Sie bleibt auf Ihrem Gerät. An das Relay von MG Softwares wird sie nur gesendet, wenn Sie einen Freigabelink erstellen (siehe unten).</td></tr>
 </table></div>
 <ul>
 <li><strong>Erstellte Datei</strong>: <code>gamiz-backup.json</code> bei Gamiz. Die anderen Apps legen nach ihrer Veröffentlichung unter denselben Bedingungen eine eigene Datei an.</li>
 <li><strong>Zweck</strong>: Ihre Daten sichern, auf einem anderen Gerät wiederfinden und in Gamiz eine Partie mit Bekannten teilen. Nichts weiter.</li>
-<li><strong>Zugriffstoken</strong>: werden auf Ihrem Gerät gespeichert und direkt zwischen Ihrem Gerät und Google ausgetauscht. Sie laufen nie über einen Server von MG Softwares.</li>
-<li><strong>Partie teilen (Gamiz)</strong>: Der Einladungslink enthält die Dateikennung und ein temporäres Zugriffstoken, das auf die <code>drive.file</code>-Berechtigung der App beschränkt ist. Senden Sie ihn nur an vertrauenswürdige Personen.</li>
+<li><strong>Zugriffstoken</strong>: werden auf Ihrem Gerät gespeichert und direkt zwischen Ihrem Gerät und Google ausgetauscht. Einzige Ausnahme ist das Teilen per Link in Gamiz, siehe unten.</li>
+<li><strong>Partie teilen (Gamiz)</strong>: Wenn Sie einen Einladungslink erstellen, sendet Gamiz Ihre Google-E-Mail-Adresse, die Dateikennung und ein auf die Berechtigung <code>drive.file</code> beschränktes, langlebiges Zugriffstoken an ein Relay von MG Softwares (gehostet bei Supabase). Das Relay speichert diese Daten und gibt Ihren Gästen damit Zugriff auf die Datei, bis Sie Drive trennen. Ihre Partien, Spieler und Fotos laufen nicht über dieses Relay. Der Link enthält die Dateikennung und die Kennung der Freigabe: Senden Sie ihn nur an vertrauenswürdige Personen. Wenn Sie eine Person zur Drive-Freigabe hinzufügen, kann jeder, der den Link oder die Kennung der Datei hat, sie lesen und bearbeiten.</li>
 <li><strong>Beenden oder löschen</strong>: Trennen Sie Drive in den App-Einstellungen oder entziehen Sie den Zugriff unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Löschen Sie die Datei danach auf Wunsch in Ihrem Drive.</li>
 </ul></section>
 
@@ -286,7 +289,7 @@
 <ul>
 <li>Google-Daten werden nur genutzt, um in der App sichtbare Funktionen bereitzustellen (Sicherung, Synchronisierung, Teilen).</li>
 <li>Sie werden weder verkauft noch an Dritte weitergegeben noch für Werbung oder Profiling verwendet.</li>
-<li>Niemand bei MG Softwares liest diese Daten: Sie erreichen mich nicht.</li>
+<li>Niemand bei MG Softwares liest diese Daten.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Sicherheit</h3>
@@ -296,6 +299,7 @@
 <ul>
 <li>Lokale Daten: bis Sie sie in der App löschen oder die App deinstallieren.</li>
 <li>Google-Drive-Dateien: bleiben in Ihrem Drive, bis Sie sie löschen.</li>
+<li>Freigabe-Relay von Gamiz: Wenn Sie Drive trennen, fordert die App die Löschung der Freigabedaten an. Sie können die Löschung auch per E-Mail bei mir verlangen.</li>
 <li>E-Mails an mich: so lange, wie nötig, um zu antworten und Ihr Anliegen zu bearbeiten.</li>
 </ul></section>
 
@@ -315,7 +319,7 @@
 <p>Bei Fragen: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div>
 <div data-l="es">
-<div class="note ok"><strong>Lo esencial.</strong> MG Softwares no tiene ningún servidor que almacene los datos de tus aplicaciones. Se quedan en tu dispositivo y, si así lo decides, en tu propio Google Drive. No vendo nada, no muestro anuncios y no recibo el contenido de tus partidas, presupuestos o libros de mantenimiento.</div>
+<div class="note ok"><strong>Lo esencial.</strong> MG Softwares no tiene ningún servidor que almacene los datos de tus aplicaciones. Se quedan en tu dispositivo y, si así lo decides, en tu propio Google Drive. Única excepción: el enlace para compartir de Gamiz, opcional (punto 4). No vendo nada, no muestro anuncios y no recibo el contenido de tus partidas, presupuestos o libros de mantenimiento.</div>
 
 <section id="resp"><h3>1. ¿Quién es el responsable?</h3>
 <p><strong>MG Softwares</strong> es un proyecto personal de desarrollo de aplicaciones, con sede en Francia, editado por <strong>Gilles Goudelin</strong>, particular.</p>
@@ -333,20 +337,20 @@
 <li><strong>Budget Familial</strong>: categorías, transacciones, objetivos de ahorro, presupuestos y preferencias.</li>
 <li><strong>VapeCraft</strong>: recetas, seguimiento de la maceración (steep) y preferencias.</li>
 </ul>
-<p>Ninguno de estos datos se envía a MG Softwares. No tengo cuentas de usuario, ni base de datos, ni servidor de aplicaciones.</p></section>
+<p>Ninguno de estos datos se envía a MG Softwares. Única excepción: si usas el enlace para compartir de Gamiz, un servidor de retransmisión conserva tu correo electrónico y un token de acceso de larga duración, como se explica en el punto 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (función opcional)</h3>
 <p>Si activas la copia o la sincronización, la aplicación te pide la autorización de Google (OAuth). Puedes no activarla nunca: la aplicación funciona sin ella.</p>
 <div class="tablewrap"><table>
 <tr><th>Permiso solicitado</th><th>Para qué sirve</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Crear y modificar <strong>únicamente los archivos creados por la aplicación</strong> en tu Drive. La aplicación no puede leer, modificar ni eliminar tus demás archivos.</td></tr>
-<tr><td><code>email</code></td><td>Mostrar en la aplicación la dirección de la cuenta de Google conectada. Se conserva en tu dispositivo y no se envía a MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Mostrar en la aplicación la dirección de la cuenta de Google conectada. Se conserva en tu dispositivo. Solo se envía al servidor de retransmisión de MG Softwares si creas un enlace para compartir (ver más abajo).</td></tr>
 </table></div>
 <ul>
 <li><strong>Archivo creado</strong>: <code>gamiz-backup.json</code> para Gamiz. Las demás aplicaciones, cuando se publiquen, crearán su propio archivo, en las mismas condiciones.</li>
 <li><strong>Finalidad</strong>: guardar tus datos, recuperarlos en otro dispositivo y, en Gamiz, compartir una partida con los tuyos. Nada más.</li>
-<li><strong>Tokens de acceso</strong>: se almacenan en tu dispositivo y se intercambian directamente entre tu dispositivo y Google. No pasan por ningún servidor de MG Softwares.</li>
-<li><strong>Compartir una partida (Gamiz)</strong>: el enlace de invitación contiene el identificador del archivo y un token de acceso temporal limitado al permiso <code>drive.file</code> de la aplicación. Envíalo solo a personas de confianza.</li>
+<li><strong>Tokens de acceso</strong>: se almacenan en tu dispositivo y se intercambian directamente entre tu dispositivo y Google. Única excepción: el enlace para compartir de Gamiz, descrito más abajo.</li>
+<li><strong>Compartir una partida (Gamiz)</strong>: si creas un enlace de invitación, Gamiz envía a un servidor de retransmisión de MG Softwares (alojado en Supabase) tu correo de Google, el identificador del archivo y un token de acceso de larga duración limitado al permiso <code>drive.file</code>. Ese servidor los conserva y los usa para dar a tus invitados acceso al archivo hasta que desconectes Drive. Tus partidas, jugadores y fotos no pasan por él. El enlace contiene el identificador del archivo y el de la invitación: envíalo solo a personas de confianza. Si añades a una persona al uso compartido de Drive, cualquiera que tenga el enlace o el identificador del archivo podrá leerlo y modificarlo.</li>
 <li><strong>Detener o eliminar</strong>: desconecta Drive en los ajustes de la aplicación o retira el acceso en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Después, elimina el archivo de tu Drive si lo deseas.</li>
 </ul></section>
 
@@ -355,7 +359,7 @@
 <ul>
 <li>Los datos de Google solo se utilizan para ofrecer las funciones visibles en la aplicación (copia, sincronización, uso compartido).</li>
 <li>No se venden, ni se transfieren a terceros, ni se utilizan para publicidad o elaboración de perfiles.</li>
-<li>Nadie en MG Softwares lee estos datos: no me llegan.</li>
+<li>Nadie en MG Softwares lee estos datos.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Seguridad</h3>
@@ -365,6 +369,7 @@
 <ul>
 <li>Datos locales: se conservan hasta que se eliminan en la aplicación o esta se desinstala.</li>
 <li>Archivos de Google Drive: se conservan en tu Drive hasta que los elimines.</li>
+<li>Servidor de retransmisión de Gamiz: cuando desconectas Drive, la aplicación solicita la eliminación de los datos para compartir. También puedes pedírmela por correo electrónico.</li>
 <li>Correos que me envías: se conservan el tiempo necesario para responderte y tramitar tu solicitud.</li>
 </ul></section>
 
@@ -384,7 +389,7 @@
 <p>Para cualquier pregunta: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div>
 <div data-l="pt">
-<div class="note ok"><strong>O essencial.</strong> A MG Softwares não tem nenhum servidor que armazene os dados dos seus aplicativos. Eles ficam no seu aparelho e, se você quiser, no seu próprio Google Drive. Não vendo nada, não exibo anúncios e não recebo o conteúdo das suas partidas, orçamentos ou cadernos de manutenção.</div>
+<div class="note ok"><strong>O essencial.</strong> A MG Softwares não tem nenhum servidor que armazene os dados dos seus aplicativos. Eles ficam no seu aparelho e, se você quiser, no seu próprio Google Drive. Única exceção: o compartilhamento por link do Gamiz, opcional (item 4). Não vendo nada, não exibo anúncios e não recebo o conteúdo das suas partidas, orçamentos ou cadernos de manutenção.</div>
 
 <section id="resp"><h3>1. Quem é o responsável?</h3>
 <p><strong>MG Softwares</strong> é um projeto pessoal de desenvolvimento de aplicativos, com base na França, editado por <strong>Gilles Goudelin</strong>, pessoa física.</p>
@@ -402,20 +407,20 @@
 <li><strong>Budget Familial</strong>: categorias, transações, metas de poupança, orçamentos e preferências.</li>
 <li><strong>VapeCraft</strong>: receitas, acompanhamento da maturação (steep) e preferências.</li>
 </ul>
-<p>Nenhum desses dados é enviado à MG Softwares. Não tenho contas de usuário, nem banco de dados, nem servidor de aplicação.</p></section>
+<p>Nenhum desses dados é enviado à MG Softwares. Única exceção: se você usar o compartilhamento por link do Gamiz, um servidor intermediário armazena seu e-mail e um token de acesso de longa duração, como explicado no item 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (recurso opcional)</h3>
 <p>Se você ativar o backup ou a sincronização, o aplicativo pede a autorização do Google (OAuth). Você pode nunca ativá-la: o aplicativo funciona sem isso.</p>
 <div class="tablewrap"><table>
 <tr><th>Permissão solicitada</th><th>Para que serve</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Criar e modificar <strong>somente os arquivos criados pelo aplicativo</strong> no seu Drive. O aplicativo não pode ler, modificar nem excluir seus outros arquivos.</td></tr>
-<tr><td><code>email</code></td><td>Exibir no aplicativo o endereço da conta do Google conectada. Ele fica no seu aparelho e não é enviado à MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Exibir no aplicativo o endereço da conta do Google conectada. Ele fica no seu aparelho. Só é enviado ao servidor intermediário da MG Softwares se você criar um link de compartilhamento (veja abaixo).</td></tr>
 </table></div>
 <ul>
 <li><strong>Arquivo criado</strong>: <code>gamiz-backup.json</code> para o Gamiz. Os outros aplicativos, quando forem publicados, criarão seu próprio arquivo, nas mesmas condições.</li>
 <li><strong>Finalidade</strong>: salvar seus dados, recuperá-los em outro aparelho e, no Gamiz, compartilhar uma partida com quem você gosta. Nada mais.</li>
-<li><strong>Tokens de acesso</strong>: ficam armazenados no seu aparelho e são trocados diretamente entre o seu aparelho e o Google. Não passam por nenhum servidor da MG Softwares.</li>
-<li><strong>Compartilhar uma partida (Gamiz)</strong>: o link de convite contém o identificador do arquivo e um token de acesso temporário limitado à permissão <code>drive.file</code> do aplicativo. Envie-o somente a pessoas de confiança.</li>
+<li><strong>Tokens de acesso</strong>: ficam armazenados no seu aparelho e são trocados diretamente entre o seu aparelho e o Google. Única exceção: o compartilhamento por link do Gamiz, descrito abaixo.</li>
+<li><strong>Compartilhar uma partida (Gamiz)</strong>: se você criar um link de convite, o Gamiz envia a um servidor intermediário da MG Softwares (hospedado na Supabase) seu e-mail do Google, o identificador do arquivo e um token de acesso de longa duração limitado à permissão <code>drive.file</code>. Esse servidor os armazena e os usa para dar aos seus convidados acesso ao arquivo até você desconectar o Drive. Suas partidas, jogadores e fotos não passam por ele. O link contém o identificador do arquivo e o do compartilhamento: envie-o somente a pessoas de confiança. Se você adicionar uma pessoa ao compartilhamento do Drive, qualquer um que tenha o link ou o identificador do arquivo poderá lê-lo e modificá-lo.</li>
 <li><strong>Parar ou excluir</strong>: desconecte o Drive nas configurações do aplicativo ou retire o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Depois, exclua o arquivo do seu Drive se quiser.</li>
 </ul></section>
 
@@ -424,7 +429,7 @@
 <ul>
 <li>Os dados do Google são usados somente para fornecer os recursos visíveis no aplicativo (backup, sincronização, compartilhamento).</li>
 <li>Eles não são vendidos, nem transferidos a terceiros, nem usados para publicidade ou criação de perfis.</li>
-<li>Ninguém na MG Softwares lê esses dados: eles não chegam até mim.</li>
+<li>Ninguém na MG Softwares lê esses dados.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Segurança</h3>
@@ -434,6 +439,7 @@
 <ul>
 <li>Dados locais: mantidos até serem excluídos no aplicativo ou até a desinstalação.</li>
 <li>Arquivos do Google Drive: mantidos no seu Drive até que você os exclua.</li>
+<li>Servidor intermediário do Gamiz: quando você desconecta o Drive, o aplicativo solicita a exclusão dos dados de compartilhamento. Você também pode pedi-la a mim por e-mail.</li>
 <li>E-mails que você me envia: mantidos pelo tempo necessário para responder e tratar o seu pedido.</li>
 </ul></section>
 
@@ -453,7 +459,7 @@
 <p>Para qualquer dúvida: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div>
 <div data-l="nl">
-<div class="note ok"><strong>Het belangrijkste.</strong> MG Softwares heeft geen server die de gegevens van je apps opslaat. Ze blijven op je apparaat en, als jij dat wilt, in je eigen Google Drive. Ik verkoop niets, toon geen reclame en ontvang de inhoud van je spellen, budgetten of onderhoudsboekjes niet.</div>
+<div class="note ok"><strong>Het belangrijkste.</strong> MG Softwares heeft geen server die de gegevens van je apps opslaat. Ze blijven op je apparaat en, als jij dat wilt, in je eigen Google Drive. Enige uitzondering: het optionele delen via een link in Gamiz (punt 4). Ik verkoop niets, toon geen reclame en ontvang de inhoud van je spellen, budgetten of onderhoudsboekjes niet.</div>
 
 <section id="resp"><h3>1. Wie is verantwoordelijk?</h3>
 <p><strong>MG Softwares</strong> is een persoonlijk project voor app-ontwikkeling, gevestigd in Frankrijk en uitgegeven door <strong>Gilles Goudelin</strong>, particulier.</p>
@@ -471,20 +477,20 @@
 <li><strong>Budget Familial</strong>: categorieën, transacties, spaardoelen, budgetten en voorkeuren.</li>
 <li><strong>VapeCraft</strong>: recepten, verloop van de rijping (steep) en voorkeuren.</li>
 </ul>
-<p>Geen van deze gegevens wordt naar MG Softwares gestuurd. Ik heb geen gebruikersaccounts, geen database en geen applicatieserver.</p></section>
+<p>Geen van deze gegevens wordt naar MG Softwares gestuurd. Enige uitzondering: als je in Gamiz deelt via een link, bewaart een tussenserver je e-mailadres en een langdurig geldig toegangstoken, zoals uitgelegd in punt 4.</p></section>
 
 <section id="drive"><h3>4. Google Drive (optionele functie)</h3>
 <p>Als je de back-up of synchronisatie inschakelt, vraagt de app je om toestemming van Google (OAuth). Je hoeft dat nooit te doen: de app werkt ook zonder.</p>
 <div class="tablewrap"><table>
 <tr><th>Gevraagde machtiging</th><th>Waarvoor ze dient</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td><strong>Alleen de bestanden die de app zelf heeft gemaakt</strong> aanmaken en wijzigen in je Drive. De app kan je andere bestanden niet lezen, wijzigen of verwijderen.</td></tr>
-<tr><td><code>email</code></td><td>In de app het adres van het verbonden Google-account tonen. Het blijft op je apparaat en wordt niet naar MG Softwares gestuurd.</td></tr>
+<tr><td><code>email</code></td><td>In de app het adres van het verbonden Google-account tonen. Het blijft op je apparaat. Het wordt alleen naar de tussenserver van MG Softwares gestuurd als je een deellink maakt (zie hieronder).</td></tr>
 </table></div>
 <ul>
 <li><strong>Gemaakt bestand</strong>: <code>gamiz-backup.json</code> voor Gamiz. De andere apps maken bij hun publicatie een eigen bestand aan, onder dezelfde voorwaarden.</li>
 <li><strong>Doel</strong>: je gegevens bewaren, ze op een ander apparaat terugvinden en in Gamiz een spel delen met je naasten. Niets anders.</li>
-<li><strong>Toegangstokens</strong>: ze worden op je apparaat opgeslagen en rechtstreeks tussen je apparaat en Google uitgewisseld. Ze gaan niet via een server van MG Softwares.</li>
-<li><strong>Een spel delen (Gamiz)</strong>: de uitnodigingslink bevat de id van het bestand en een tijdelijk toegangstoken dat beperkt is tot de machtiging <code>drive.file</code> van de app. Stuur hem alleen naar mensen die je vertrouwt.</li>
+<li><strong>Toegangstokens</strong>: ze worden op je apparaat opgeslagen en rechtstreeks tussen je apparaat en Google uitgewisseld. Enige uitzondering: delen via een link in Gamiz, zie hieronder.</li>
+<li><strong>Een spel delen (Gamiz)</strong>: als je een uitnodigingslink maakt, stuurt Gamiz je Google-e-mailadres, de id van het bestand en een langdurig geldig toegangstoken dat beperkt is tot de machtiging <code>drive.file</code> naar een tussenserver van MG Softwares (gehost bij Supabase). Die bewaart ze en geeft je gasten daarmee toegang tot het bestand, totdat je Drive loskoppelt. Je spellen, spelers en foto’s gaan niet via deze server. De link bevat de id van het bestand en die van de uitnodiging: stuur hem alleen naar mensen die je vertrouwt. Als je iemand toevoegt aan het delen via Drive, kan iedereen die de link of de id van het bestand heeft het lezen en wijzigen.</li>
 <li><strong>Stoppen of verwijderen</strong>: verbreek de verbinding met Drive in de instellingen van de app of trek de toegang in op <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Verwijder daarna desgewenst het bestand in je Drive.</li>
 </ul></section>
 
@@ -493,7 +499,7 @@
 <ul>
 <li>De Google-gegevens worden alleen gebruikt voor de functies die je in de app ziet (back-up, synchronisatie, delen).</li>
 <li>Ze worden niet verkocht, niet aan derden overgedragen en niet gebruikt voor reclame of profilering.</li>
-<li>Niemand bij MG Softwares leest deze gegevens: ze bereiken mij niet.</li>
+<li>Niemand bij MG Softwares leest deze gegevens.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Beveiliging</h3>
@@ -503,6 +509,7 @@
 <ul>
 <li>Lokale gegevens: bewaard tot ze in de app worden verwijderd of de app wordt verwijderd.</li>
 <li>Google Drive-bestanden: bewaard in je Drive tot je ze verwijdert.</li>
+<li>Tussenserver van Gamiz: als je Drive loskoppelt, vraagt de app om verwijdering van de deelgegevens. Je kunt mij dat ook per e-mail vragen.</li>
 <li>E-mails die je me stuurt: bewaard zolang nodig is om te antwoorden en je verzoek te behandelen.</li>
 </ul></section>
 
@@ -522,7 +529,7 @@
 <p>Voor al je vragen: <a data-mail href="#">contact [at] mg-softwares.fr</a></p></section>
 </div>
 <div data-l="pl">
-<div class="note ok"><strong>Najważniejsze.</strong> MG Softwares nie ma żadnego serwera przechowującego dane z Twoich aplikacji. Zostają na Twoim urządzeniu, a jeśli tak zdecydujesz, także na Twoim własnym Dysku Google. Niczego nie sprzedaję, nie wyświetlam reklam i nie otrzymuję treści Twoich gier, budżetów ani książek serwisowych.</div>
+<div class="note ok"><strong>Najważniejsze.</strong> MG Softwares nie ma żadnego serwera przechowującego dane z Twoich aplikacji. Zostają na Twoim urządzeniu, a jeśli tak zdecydujesz, także na Twoim własnym Dysku Google. Jedyny wyjątek to opcjonalne udostępnianie linkiem w Gamiz (punkt 4). Niczego nie sprzedaję, nie wyświetlam reklam i nie otrzymuję treści Twoich gier, budżetów ani książek serwisowych.</div>
 
 <section id="resp"><h3>1. Kto odpowiada za dane?</h3>
 <p><strong>MG Softwares</strong> to osobisty projekt tworzenia aplikacji prowadzony we Francji, którego wydawcą jest <strong>Gilles Goudelin</strong>, osoba prywatna.</p>
@@ -540,20 +547,20 @@
 <li><strong>Budget Familial</strong>: kategorie, transakcje, cele oszczędnościowe, budżety i preferencje.</li>
 <li><strong>VapeCraft</strong>: receptury, przebieg dojrzewania (steep) i preferencje.</li>
 </ul>
-<p>Żadne z tych danych nie są wysyłane do MG Softwares. Nie mam kont użytkowników, bazy danych ani serwera aplikacji.</p></section>
+<p>Żadne z tych danych nie są wysyłane do MG Softwares. Jedyny wyjątek: jeśli korzystasz z udostępniania linkiem w Gamiz, serwer pośredniczący przechowuje Twój adres e-mail i długoterminowy token dostępu, jak opisano w punkcie 4.</p></section>
 
 <section id="drive"><h3>4. Dysk Google (funkcja opcjonalna)</h3>
 <p>Jeśli włączysz kopię zapasową lub synchronizację, aplikacja poprosi o autoryzację Google (OAuth). Możesz jej nigdy nie włączać: aplikacja działa bez niej.</p>
 <div class="tablewrap"><table>
 <tr><th>Wymagane uprawnienie</th><th>Do czego służy</th></tr>
 <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Tworzenie i modyfikowanie <strong>wyłącznie plików utworzonych przez aplikację</strong> na Twoim Dysku. Aplikacja nie może czytać, modyfikować ani usuwać innych plików.</td></tr>
-<tr><td><code>email</code></td><td>Wyświetlanie w aplikacji adresu połączonego konta Google. Adres zostaje na Twoim urządzeniu i nie jest wysyłany do MG Softwares.</td></tr>
+<tr><td><code>email</code></td><td>Wyświetlanie w aplikacji adresu połączonego konta Google. Adres zostaje na Twoim urządzeniu. Do serwera pośredniczącego MG Softwares trafia tylko wtedy, gdy utworzysz link do udostępniania (patrz niżej).</td></tr>
 </table></div>
 <ul>
 <li><strong>Tworzony plik</strong>: <code>gamiz-backup.json</code> dla Gamiz. Pozostałe aplikacje po publikacji utworzą własny plik na tych samych zasadach.</li>
 <li><strong>Cel</strong>: zachowanie danych, odzyskanie ich na innym urządzeniu, a w Gamiz także udostępnienie gry bliskim. Nic więcej.</li>
-<li><strong>Tokeny dostępu</strong>: są przechowywane na Twoim urządzeniu i wymieniane bezpośrednio między nim a Google. Nie przechodzą przez żaden serwer MG Softwares.</li>
-<li><strong>Udostępnianie gry (Gamiz)</strong>: link z zaproszeniem zawiera identyfikator pliku i tymczasowy token dostępu ograniczony do uprawnienia <code>drive.file</code> aplikacji. Wysyłaj go tylko zaufanym osobom.</li>
+<li><strong>Tokeny dostępu</strong>: są przechowywane na Twoim urządzeniu i wymieniane bezpośrednio między nim a Google. Jedyny wyjątek to udostępnianie linkiem w Gamiz, opisane niżej.</li>
+<li><strong>Udostępnianie gry (Gamiz)</strong>: jeśli utworzysz link z zaproszeniem, Gamiz wysyła do serwera pośredniczącego MG Softwares (hostowanego w Supabase) Twój adres e-mail Google, identyfikator pliku i długoterminowy token dostępu ograniczony do uprawnienia <code>drive.file</code>. Serwer przechowuje je i używa ich, aby dać zaproszonym osobom dostęp do pliku, dopóki nie odłączysz Dysku. Twoje gry, gracze i zdjęcia nie przechodzą przez ten serwer. Link zawiera identyfikator pliku i identyfikator udostępnienia: wysyłaj go tylko zaufanym osobom. Jeśli dodasz osobę do udostępniania na Dysku, każdy, kto ma link lub identyfikator pliku, może go czytać i zmieniać.</li>
 <li><strong>Wyłączenie lub usunięcie</strong>: odłącz Dysk w ustawieniach aplikacji lub cofnij dostęp na stronie <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Potem, jeśli chcesz, usuń plik ze swojego Dysku.</li>
 </ul></section>
 
@@ -562,7 +569,7 @@
 <ul>
 <li>Dane Google służą wyłącznie do działania funkcji widocznych w aplikacji (kopia zapasowa, synchronizacja, udostępnianie).</li>
 <li>Nie są sprzedawane, przekazywane osobom trzecim ani używane do reklam lub profilowania.</li>
-<li>Nikt w MG Softwares nie czyta tych danych: nie docierają do mnie.</li>
+<li>Nikt w MG Softwares nie czyta tych danych.</li>
 </ul></section>
 
 <section id="secu"><h3>6. Bezpieczeństwo</h3>
@@ -572,6 +579,7 @@
 <ul>
 <li>Dane lokalne: przechowywane do czasu usunięcia ich w aplikacji lub jej odinstalowania.</li>
 <li>Pliki na Dysku Google: przechowywane na Twoim Dysku, dopóki ich nie usuniesz.</li>
+<li>Serwer pośredniczący Gamiz: gdy odłączysz Dysk, aplikacja prosi o usunięcie danych udostępniania. Możesz też poprosić mnie o to e-mailem.</li>
 <li>E-maile, które do mnie wysyłasz: przechowywane przez czas potrzebny na odpowiedź i załatwienie sprawy.</li>
 </ul></section>
 
