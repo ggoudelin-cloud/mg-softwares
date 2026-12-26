@@ -360,3 +360,8 @@ h1,h2{overflow-wrap:break-word;hyphens:manual}
 .sheet .small{color:#444}.sheet li::marker{color:#8A5A00}
 @media print{:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#000;--muted:#333}}
 .hero .wrap>*{min-width:0}.badge{flex-wrap:wrap;max-width:100%}
+
+/* Logo de Gamiz */
+.gz-logo{display:flex;align-items:center;gap:16px;margin-bottom:20px;font-size:2rem}
+.gz-logo img{border-radius:22px;box-shadow:0 10px 28px rgba(240,37,143,.35)}
+.badge img{display:block;border-radius:7px}
