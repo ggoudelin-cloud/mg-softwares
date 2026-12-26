@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mg-softwares.fr/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
   <url><loc>https://mg-softwares.fr/gamiz.html</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
+  <url><loc>https://mg-softwares.fr/gamiz-tarot.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mg-softwares.fr/gamiz-flechettes.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://mg-softwares.fr/privacy.html</loc><lastmod>2026-12-25</lastmod><priority>0.4</priority></url>
   <url><loc>https://mg-softwares.fr/terms.html</loc><lastmod>2026-12-24</lastmod><priority>0.4</priority></url>
   <url><loc>https://mg-softwares.fr/mentions-legales.html</loc><lastmod>2026-12-24</lastmod><priority>0.4</priority></url>
@@ -12,7 +14,7 @@
   <url><loc>https://mg-softwares.fr/feuille-de-score-skyjo-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/compteur-points-uno.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-uno-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mg-softwares.fr/compteur-points-tarot.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mg-softwares.fr/compteur-points-tarot.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-tarot-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-yams.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-yams-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
@@ -20,7 +22,7 @@
   <url><loc>https://mg-softwares.fr/feuille-de-score-molkky-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/compteur-points-petanque.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-petanque-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mg-softwares.fr/compteur-points-flechettes.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mg-softwares.fr/compteur-points-flechettes.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-flechettes-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/compteur-points-qwirkle.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://mg-softwares.fr/feuille-de-score-qwirkle-a-imprimer.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
